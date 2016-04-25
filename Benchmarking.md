@@ -1,14 +1,14 @@
 ## Test cases
 
-[[Crater|benchmark-crater]]
+[[Crater|Benchmarking: Crater]]
 
-[[Delta|benchmark-delta]]
+[[Delta|Benchmarking: Delta]]
 
-[[Etopo|benchmark-etopo]]
+[[Etopo|Benchmarking: Etopo]]
 
-[[Flexure|benchmark-flexure]]
+[[Flexure|Benchmarking: Flexure]]
 
-[[Mountain|benchmark-mountain]]
+[[Mountain|Benchmarking: Mountain]]
 
-[[Strikeslip|benchmark-strikeslip]]
+[[Strikeslip|Benchmarking: Strikeslip]]
 
