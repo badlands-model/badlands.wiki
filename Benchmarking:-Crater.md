@@ -1,5 +1,3 @@
-## Crater benchmark results
-
 #### 160422 commit 77c5a62104ea9dfda4f7f2aac871a13d91248348
 
 Only running to 100kyears as the intended 200kyears takes too long.
