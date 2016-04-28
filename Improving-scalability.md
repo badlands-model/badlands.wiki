@@ -1,0 +1,35 @@
+We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right now, it performs best with around 3-4 CPUs, and then performance *decreases* as you add more CPUs.
+
+Ideas:
+
+## Switch to shared memory
+
+A common operation that MPI is used for is partitioning a numpy array, doing work independently, then recombining the results (usually using the MPI_MAX operation).
+
+Doing this work in a shared memory region might improve scalability.
+
+It might be slower for machines with separate memory (i.e. nodes connected by a network rather than using the same physical RAM).
+
+## Workload levelling
+
+The current MPI code partitions works between the nodes and then hopes that the workloads between the nodes are even. The execution time for a task split in this way is the *worst-case* execution time of all of the nodes.
+
+1. Is this an issue? Are nodes sitting idle?
+2. Split work into smaller chunks and allocate it more flexibly to even out the workload between nodes
+
+## Restructure 
+
+Rearrange ops to encourage overlapping/async operations. This would involve looking at what dependencies exist and 'unravelling' them so that more work can be done simultaneously
+
+Critically, the major dependency is that time step N+1 depends on the result of time N. There might be opportunities for optimisation where e.g. we know data at time N will not change and so we can start on time N+1's processing early.
+
+Writing output is a good opportunity for async processing. We can save the results at time N and write its output in the background while time N+1 is calculating. (Writing output is very slow at the moment.)
+
+# Stuff that would improve single-node performance
+
+* The benchmark machine (Xeon X5675) has a lot of cores but does not have great single-core performance compared with more recent CPUs.
+
+# Misc
+
+* The benchmark machine is dual-socket; we might see better multicore performance from a machine with more cores in a single package (such as those at NCI) rather than one with more sockets.
+* Similar to above, we run the benchmarks on a VM under OS X. We don't have great control over CPU affinity; locking the processes to a single CPU package would probably improve performance.
