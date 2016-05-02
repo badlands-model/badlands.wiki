@@ -1,0 +1,31 @@
+RemoteModel is designed to provide the same interface as Model, except that it wraps up a cluster of remote nodes.
+
+This is intended to be completely transparent to you. Ideally, you should be able to substitute RemoteModel for Model and everything will run in parallel with no code changes required.
+
+## Cluster design
+
+RemoteModel uses a master-slave architecture where one master node (running the RemoteModel) controls a number of slave nodes (running the Model proper). 
+
+## Differences
+
+```__init__``` on RemoteModel expects that an IPython Parallel MPI cluster is already running with profile name 'mpi'. You can change the name of the cluster by passing in a different name for the 'profile' parameter.
+
+## Accessing properties of the Model objects
+
+Model keeps a lot of internal state. Unfortunately, that means that the state is spread across the remote nodes and is not easily accessible to the user of the RemoteModel object.
+
+If ```remote``` is your RemoteModel object, the IPython Parallel View object is stored in remote._view. You can access the remote nodes through this. The Model object running on the remote nodes is stored in the 'model' variable in the remote namespace. For example, to retrieve the variable 'input' from a remote, you would use something like:
+
+    remoteModel._view['model.input']
+
+This will return the value of 'input' for each of the remote nodes in a list.
+
+pyBadlands generally stores the same state on all remote nodes. As a shortcut, RemoteModel will forward any missing attribute accesses to the first remote Model object. You can type something like:
+
+    remote.input
+
+in exactly the same way you would
+
+    model.input
+
+and get the same result - assuming that you want node 0. In this way, RemoteModel and Model will behave exactly the same (from the programmer's point of view) most of the time.
