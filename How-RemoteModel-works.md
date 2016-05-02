@@ -2,6 +2,16 @@ RemoteModel is designed to provide the same interface as Model, except that it w
 
 This is intended to be completely transparent to you. Ideally, you should be able to substitute RemoteModel for Model and everything will run in parallel with no code changes required.
 
+## Model?
+
+```Model``` is a Python class which wraps up all of the operations required to run the pyBadlands model. You will normally interact with it through three methods:
+
+* ```__init__()```: initialise the model
+* ```load_xml()```: load an XML configuration file
+* ```run_to_time()```: run the model to a specified year
+
+```RemoteModel``` provides exactly the same interface, but it abstracts away the complexities of running these operations on a cluster of machines.
+
 ## Cluster design
 
 RemoteModel uses a master-slave architecture where one master node (running the RemoteModel) controls a number of slave nodes (running the Model proper). 
