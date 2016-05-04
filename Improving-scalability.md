@@ -44,6 +44,8 @@ Writing output is a good opportunity for async processing. We can save the resul
 
 # Lessons learned
 
-Multi-CPU tasks under VirtualBox do not scale well.
+## Multi-CPU tasks under VirtualBox do not scale well.
+
+Same hardware (Mac Pro dual X5697 32GB RAM), but running under VirtualBox 5.0.18 vs. running Ubuntu 14.04 on native hardware.
 
 [[images/virtualbox-vs-native.png]]
