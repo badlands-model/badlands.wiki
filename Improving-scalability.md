@@ -46,4 +46,4 @@ Writing output is a good opportunity for async processing. We can save the resul
 
 Multi-CPU tasks under VirtualBox do not scale well.
 
-[[virtualbox-vs-native.png]]
+[[images/virtualbox-vs-native.png]]
