@@ -41,3 +41,9 @@ Writing output is a good opportunity for async processing. We can save the resul
 
 * The benchmark machine is dual-socket; we might see better multicore performance from a machine with more cores in a single package (such as those at NCI) rather than one with more sockets.
 * Similar to above, we run the benchmarks on a VM under OS X. We don't have great control over CPU affinity; locking the processes to a single CPU package would probably improve performance.
+
+# Lessons learned
+
+Multi-CPU tasks under VirtualBox do not scale well.
+
+[[virtualbox-vs-native.png]]
