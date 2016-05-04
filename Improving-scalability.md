@@ -1,5 +1,12 @@
 We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right now, it performs best with around 3-4 CPUs, and then performance *decreases* as you add more CPUs.
 
+## Identified bottlenecks
+
+* 160504: crater bottlenecking on gaussian filter, which doesn't seem to be parallelised
+* 160504: HRtest bottlenecking on compute_flow::filling, which is not parallelised (this is an open research problem)
+* 160504: all tests seem slow under VirtualBox, retest on native hardware as MPI performance seems better
+* 160504: in some cases, running a task on one core and broadcasting the result is slightly faster than running the task on all cores
+
 Ideas:
 
 ## Switch to shared memory
