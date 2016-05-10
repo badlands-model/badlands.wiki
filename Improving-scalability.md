@@ -2,9 +2,9 @@ We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right no
 
 ## Identified bottlenecks
 
+* 160509: memset in FLWnetwork (presumably ```allocs = -1```) takes ~9% of time on HRtest
 * 160504: crater bottlenecking on gaussian filter, which doesn't seem to be parallelised
 * 160504: HRtest bottlenecking on compute_flow::filling, which is not parallelised (this is an open research problem)
-* 160504: all tests seem slow under VirtualBox, retest on native hardware as MPI performance seems better
 * 160504: in some cases, running a task on one core and broadcasting the result is slightly faster than running the task on all cores
 * 160504: flowNetwork.py::SFD_receivers does a number of Allreduce calls, which accounts of ~20% of total execution time for smaller models. Try combining these.
 
