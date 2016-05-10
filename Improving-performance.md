@@ -55,3 +55,8 @@ See https://github.com/badlands-model/pyBadlands/commit/0c3acd2f44de19363d8cd539
 
 In this case, a numpy array of type 'int' was used as input to an INTEGER argument in FORTRAN code. On a 64-bit system, numpy's 'int' is an int64, but FORTRAN INTEGER is 32 bits. A lot of time was spent copying and converting the arrays back and forth.
 
+## When interfacing Python and FORTRAN code, use FORTRAN order for multidimensional arrays
+
+See https://github.com/badlands-model/pyBadlands/commit/65326be32ef146a71630180c0c2ab3f1baeafaab
+
+Like above, when the FORTRAN code is called, numpy converts from the numpy array to the FORTRAN array. Even though the data size is the same (int32) the layout is different (row-major vs. column-major) necessitating a complete copy and reordering of the array. This is where around half of the execution time was spent.
