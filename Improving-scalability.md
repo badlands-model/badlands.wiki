@@ -2,7 +2,6 @@ We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right no
 
 ## Identified bottlenecks
 
-* 160509: memset in FLWnetwork (presumably ```allocs = -1```) takes ~9% of time on HRtest
 * 160504: crater bottlenecking on gaussian filter, which doesn't seem to be parallelised
 * 160504: HRtest bottlenecking on compute_flow::filling, which is not parallelised (this is an open research problem)
 * 160504: in some cases, running a task on one core and broadcasting the result is slightly faster than running the task on all cores
@@ -49,3 +48,10 @@ Writing output is a good opportunity for async processing. We can save the resul
 Same hardware (Mac Pro dual X5697 32GB RAM), but running under VirtualBox 5.0.18 vs. running Ubuntu 14.04 on native hardware.
 
 [[images/virtualbox-vs-native.png]]
+
+## When interfacing Python and FORTRAN code, ensure that data types match
+
+See https://github.com/badlands-model/pyBadlands/commit/0c3acd2f44de19363d8cd539363770d843178e7b
+
+In this case, a numpy array of type 'int' was used as input to an INTEGER argument in FORTRAN code. On a 64-bit system, numpy's 'int' is an int64, but FORTRAN INTEGER is 32 bits. A lot of time was spent copying and converting the arrays back and forth.
+
