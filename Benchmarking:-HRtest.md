@@ -1,3 +1,9 @@
+#### 160513 commit 8b2f4648
+
+    HRtest 10
+
+[[images/160513-8b2f4648-hrtest.png]]
+
 #### 160426 commit a28ec3ad4ec407f1a72bfc22776cddf27ced3ccf
 
     python benchwrap.py HRtest 10

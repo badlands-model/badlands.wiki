@@ -1,3 +1,9 @@
+#### 160426 commit 8b2f4648
+
+    flexure 200000
+
+[[images/160513-8b2f4648-flexure.png]]
+
 #### 160426 commit 77c5a62104ea9dfda4f7f2aac871a13d91248348
 
     python benchwrap.py flexure 100000

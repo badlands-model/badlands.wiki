@@ -1,3 +1,9 @@
+#### 160513 commit 8b2f4648
+
+    delta 50000
+
+[[images/160513-8b2f4648-delta.png]]
+
 #### 160426 commit 77c5a62104ea9dfda4f7f2aac871a13d91248348
 
     python benchwrap.py delta 10000

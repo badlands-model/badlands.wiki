@@ -1,3 +1,9 @@
+#### 160513 commit 8b2f4648
+
+    strikeslip 50000
+
+[[images/160513-8b2f4648-strikeslip.png]]
+
 #### 160426 commit c391763c9d3d48b7613069cf11e2f138bb93772b
 
     python benchwrap.py strikeslip 50000
