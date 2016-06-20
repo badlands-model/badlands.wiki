@@ -7,7 +7,7 @@
 
 1. Install Homebrew packages
 
-  TODO
+        brew install open-mpi
 
 2. Install Anaconda
 
@@ -17,7 +17,7 @@
 
   From the command line:
 
-      ~/anaconda/bin/conda create --name pybadlands llvmlite==0.8.0 jupyter markupsafe singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib mpi4py pandas
+      ~/anaconda/bin/conda create --name pybadlands llvmlite==0.8.0 jupyter markupsafe singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas
 
   This will install most of the Python dependencies.
 
@@ -31,7 +31,7 @@
 
   These packages are not included with Anaconda and must be installed separately.
 
-      pip install zmq git+https://github.com/badlands-model/triangle plotly python-mpltoolkits.basemap
+      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly python-mpltoolkits.basemap
 
 6. Download pyBadlands and pyBadlands-Companion
 
