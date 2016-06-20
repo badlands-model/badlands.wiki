@@ -9,29 +9,29 @@
 
 1. Install Homebrew packages
 
-TODO
+  TODO
 
 2. Install Anaconda
 
-The easiest way to get the Python dependencies is to install Anaconda. Download it from https://www.continuum.io/downloads. Get the Python 2.7 Mac OS X 64-bit installer. At the time of writing, this can be downloaded from http://repo.continuum.io/archive/Anaconda2-4.0.0-MacOSX-x86_64.pkg
+  The easiest way to get the Python dependencies is to install Anaconda. Download it from https://www.continuum.io/downloads. Get the Python 2.7 Mac OS X 64-bit installer. At the time of writing, this can be downloaded from http://repo.continuum.io/archive/Anaconda2-4.0.0-MacOSX-x86_64.pkg
 
 3. Create a new Anaconda environment
 
-From the command line:
+  From the command line:
 
     ~/anaconda/bin/conda create --name pybadlands llvmlite==0.8.0 jupyter markupsafe singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib mpi4py pandas
 
-This will install most of the Python dependencies.
+  This will install most of the Python dependencies.
 
 4. Activate the Anaconda environment
 
-In order to use pyBadlands, you will need to do this each time you open a terminal.
+  In order to use pyBadlands, you will need to do this each time you open a terminal.
 
     source ~/anaconda/bin/activate pybadlands
 
 5. Install the remaining Python dependencies
 
-These packages are not included with Anaconda and must be installed separately.
+  These packages are not included with Anaconda and must be installed separately.
 
     pip install zmq git+https://github.com/badlands-model/triangle plotly python-mpltoolkits.basemap
 
