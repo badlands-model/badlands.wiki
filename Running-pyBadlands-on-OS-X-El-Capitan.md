@@ -35,19 +35,19 @@
 
 6. Download pyBadlands and pyBadlands-Companion
 
-    git clone https://github.com/badlands-model/pyBadlands.git
-    git clone https://github.com/badlands-model/pyBadlands-Companion.git
+        git clone https://github.com/badlands-model/pyBadlands.git
+        git clone https://github.com/badlands-model/pyBadlands-Companion.git
 
 7. Compile pyBadlands
 
-    cd pyBadlands/pyBadlands/libUtils
-    make
-    cd -
+        cd pyBadlands/pyBadlands/libUtils
+        make
+        cd -
 
 8. Install pyBadlands and pyBadlands-Companion
 
-    pip install -e pyBadlands
-    pip install -e pyBadlands-Companion
+        pip install -e pyBadlands
+        pip install -e pyBadlands-Companion
 
 ## Usage
 
