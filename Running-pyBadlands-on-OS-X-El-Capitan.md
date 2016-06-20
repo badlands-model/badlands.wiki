@@ -1,5 +1,3 @@
-> In progress
-
 ## Assumptions
 
 * You're running OS X El Capitan
