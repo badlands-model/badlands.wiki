@@ -33,7 +33,7 @@ In order to use pyBadlands, you will need to do this each time you open a termin
 
 These packages are not included with Anaconda and must be installed separately.
 
-    pip install zmq git+https://github.com/badlands-model/triangle plotly libnetcdf-dev python-mpltoolkits.basemap
+    pip install zmq git+https://github.com/badlands-model/triangle plotly python-mpltoolkits.basemap
 
 6. Download pyBadlands and pyBadlands-Companion
 
@@ -42,7 +42,7 @@ These packages are not included with Anaconda and must be installed separately.
 
 7. Compile pyBadlands
 
-    cd pyBadlands/libUtils
+    cd pyBadlands/pyBadlands/libUtils
     make
     cd -
 
@@ -59,14 +59,9 @@ When you want to enter the pyBadlands environment, from the terminal:
 
 ## Examples
 
-Once the pyBadlands environment is active, you can run it in two ways. The easiest is to use the example notebooks supplied with pyBadlands. To run the notebook server:
+Once the pyBadlands environment is active, you can run the example notebooks like so:
 
     cd pyBadlands/Examples
     jupyter notebook
 
-You can then open the notebook at http://localhost:8888
-
-If you want to run scripts from the command line,
-
-    TODO
-
+You can then open the notebook in your web browser at http://localhost:8888
