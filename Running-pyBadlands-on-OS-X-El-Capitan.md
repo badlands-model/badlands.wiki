@@ -62,6 +62,6 @@ When you want to enter the pyBadlands environment, from the terminal:
 Once the pyBadlands environment is active, you can run the example notebooks like so:
 
     cd pyBadlands/Examples
-    jupyter notebook
+    DYLD_LIBRARY_PATH=<absolute path to your installation>/pyBadlands/pyBadlands/libUtils/ jupyter notebook
 
-You can then open the notebook in your web browser at http://localhost:8888
+The notebook will probably open in your web browser automatically. If not, you can open it at http://localhost:8888 . 
