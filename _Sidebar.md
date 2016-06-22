@@ -2,9 +2,9 @@
 * [Home][home]
 * Getting start
     - [Quick start][quickinstall]
-    - [Kitematic Windows & OS X][kitematic]
+    - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
-    - [El Capitan local install][osxinstall]
+    - [Without Docker OS X][osxinstall]
 * Parallelisation
     - [Improving performance][perf]
     - [Remote model][remote]
