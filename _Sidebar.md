@@ -2,7 +2,7 @@
 * [Home][home]
 * Getting start
     - [Quick start][quickinstall]
-    - [Kitematic Windows & OSX][kitematic]
+    - [Kitematic Windows & OS X][kitematic]
     - [Docker Linux][dockerinstall]
     - [El Capitan local install][osxinstall]
 * Parallelisation
