@@ -4,18 +4,18 @@ In **pyBadlands**, a XML input file is used to set the parameters and conditions
 
 For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB). 
 
-- [Grid structure](https://github.com/badlands-model/pyBadlands/wiki/_new#grid-structure)
-- [Time structure](https://github.com/badlands-model/pyBadlands/wiki/_new#time-structure)
-- [Stratal structure](https://github.com/badlands-model/pyBadlands/wiki/_new#stratal-structure)
-- [Sea-level structure](https://github.com/badlands-model/pyBadlands/wiki/_new#sea-level-structure)
-- [Tectonic structure](https://github.com/badlands-model/pyBadlands/wiki/_new#tectonic-structure)
-- [Precipitation structure](https://github.com/badlands-model/pyBadlands/wiki/_new#precipitation-structure)
-- [Stream power law structure](https://github.com/badlands-model/pyBadlands/wiki/_new#stream-power-law-structure)
-- [Transport capacity structure](https://github.com/badlands-model/pyBadlands/wiki/_new#transport-capacity-structure)
-- [Hillslope structure](https://github.com/badlands-model/pyBadlands/wiki/_new#hillslope-structure)
-- [Flexural isostasy structure](https://github.com/badlands-model/pyBadlands/wiki/_new#flexural-isostasy-structure)
-- [Filter structure](https://github.com/badlands-model/pyBadlands/wiki/_new#filter-structure)
-- [Output folder](https://github.com/badlands-model/pyBadlands/wiki/_new#output-folder)
+- [Grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure)
+- [Time structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#time-structure)
+- [Stratal structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#stratal-structure)
+- [Sea-level structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#sea-level-structure)
+- [Tectonic structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#tectonic-structure)
+- [Precipitation structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#precipitation-structure)
+- [Stream power law structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#stream-power-law-structure)
+- [Transport capacity structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#transport-capacity-structure)
+- [Hillslope structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#hillslope-structure)
+- [Flexural isostasy structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#flexural-isostasy-structure)
+- [Filter structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#filter-structure)
+- [Output folder](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#output-folder)
 
 ## Grid structure
 
