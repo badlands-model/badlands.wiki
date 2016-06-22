@@ -2,12 +2,12 @@
 * [Home][home]
 * [Docker installation][dockerinstall]
 * [Local installation][localinstall]
-* [Parallelisation]
+* Parallelisation
     * [Improving performance][perf]
     * [Remote model][remote]
     * [Docker parallel][dockpar]
     * [MPI run][mpirun]
-    * [Benchmarks]
+    * Benchmarks
         * [Delta benchmark][pardelta]
 
 [home]: https://github.com/badlands-model/pyBadlands/wiki
