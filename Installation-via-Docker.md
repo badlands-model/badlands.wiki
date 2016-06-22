@@ -4,7 +4,7 @@ Dockers allow developers to create completely self contained, ready to use, port
 
 The other key benefit is the [Docker Hub](https://hub.docker.com/) ecosystem. This service provides two key functions:
 
-- **Automated Builds**: Whenever a change is made to the Underworld repositories, this triggers the generation of a new docker image build at Docker Hub. The build is created by taking a fresh Linux image (Debian), installing Underworld’s dependencies, and then downloading and compiling Underworld.
+- **Automated Builds**: Whenever a change is made to the pyBadlands repositories, this triggers the generation of a new docker image build at Docker Hub. The build is created by taking a fresh Linux image (Ubuntu), installing pyBadlands’s dependencies, and then downloading and compiling pyBadlands.
 - **Image Publication**: Once the automated build process is complete, the fully baked image is made available at Docker Hub. Users can obtain this image directly via the command line (see below). This allows users to obtain the very latest development version of the code immediately, and to update trivially. Stable versions of the code will also be made available (soon), and can easily be selected at the command line.
 
 Our Docker Hub page is here:  
@@ -44,9 +44,9 @@ It is important to understand the difference between these two docker objects.
 
 - **Images**: Images are essential snapshots of containers at a particular instance. By taking a snapshot of a container, developers are able to completely encapsulate the environment necessary to run an application. Images are the objects published to the Docker Hub. They are read-only.
 
-When a user executes docker run, effectively they are creating a **new** container, the starting point of which is the docker image originally obtained from the Docker Hub. This container may be used ephemerally (with execution effectively restarting from the image each time), or may be retained and modified (as is more typical for traditional VM use). For Underworld dockers, ephemeral usage is usually the most natural choice.
+When a user executes docker run, effectively they are creating a **new** container, the starting point of which is the docker image originally obtained from the Docker Hub. This container may be used ephemerally (with execution effectively restarting from the image each time), or may be retained and modified (as is more typical for traditional VM use). For pyBadlands dockers, ephemeral usage is usually the most natural choice.
 
-You may convince yourself of these details using the `docker images` and `docker ps` commands. The former command will list the docker images you have available locally, while the latter will list all your containers. If you have already ran an Underworld2 docker (as we did earlier using the `docker run` command), you should have a local copy of the badlandsmodel/badlands-demo image:
+You may convince yourself of these details using the `docker images` and `docker ps` commands. The former command will list the docker images you have available locally, while the latter will list all your containers. If you have already ran an pyBadlands docker (as we did earlier using the `docker run` command), you should have a local copy of the badlandsmodel/badlands-demo image:
 
 ```
 $ docker images
@@ -64,7 +64,7 @@ CONTAINER ID        IMAGE                                  COMMAND              
 
 Note that we used the **-a** option which lists **all** containers, including those which are no longer running. From the `STATUS` column, we can see that only a single container is currently running. The `IMAGE` column shows which image the container was derived from. Exited containers may be restarted using the `docker start` command, while you may remove containers you no longer require using `docker rm`. Similarly, redundant images may be deleted using `docker rmi`.
 
-# Launching Underworld dockers
+# Launching pyBadlands dockers
 
 Let’s take a closer look at the `docker run` command:
 
