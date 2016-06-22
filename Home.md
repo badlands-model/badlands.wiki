@@ -1,7 +1,28 @@
-# Useful pyBadlands documentation
-
+# Some notes on pyBadlands model
 
 <div align="center">
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/sketch.png" alt="sketch Badlands" title="sketch of Badlands range of models."</img>
 </div>
 _A schematic of 2D landscape evolution model illustrating the main variables and forces simulated with Badlands: z is the surface elevation, r refers to rainfall, sl to sea-level fluctuations, f to the flexural isostasy and u to geodynamic forces (from [**Salles & Hardiman, 2016**](http://dx.doi.org/10.1016/j.cageo.2016.03.011))._
+
+## What will you find in this wiki?
+
+- some explanations on how to use **pyBadlands** via *Docker* and *Kitematic* on all platforms (OSX, Windows & Linux), 
+- a documentation on how to install **pyBadlands** and the associated dependencies on *Linux* and *OSX*,
+- some technical notes regarding the parallelisation and benchmarks that we are currently developing to improve the performance of the code.
+
+Navigate through the sidebar menu on the top right corner of the page...
+
+## Further information
+
+A **PDF** containing some notes on how to use **pyBadlands** via Docker, setup initial models and run examples is available through the following:
+
+- [presentation](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB) of pyBadlands which we usually use during our workshop. 
+
+For pre- & post-processing it is also recommended to use the:
+
+- [companion](https://github.com/badlands-model/pyBadlands-Companion) which is already shipped in the Docker container.
+
+## Some questions?
+
+If you come accross a bug or if you need some help compiling or using the code, [drop us a line](mailto:tristan.salles@sydney.edu.au).
