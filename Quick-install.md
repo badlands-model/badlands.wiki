@@ -6,7 +6,7 @@ You can run **pyBadlands** using [Kitematic](https://kitematic.com/), a graphica
 
 ## Running on Linux
 
-**pyBadlands** is available through the [Docker hub](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). For more information on Dockers and running on the command line please see our [blog post](https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker).
+**pyBadlands** is available through the [Docker hub](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). For more information on Dockers and running on the command line please see the following [wiki page](https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker).
 
 ## Running from source code
 
