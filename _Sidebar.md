@@ -5,6 +5,7 @@
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
+* [Input file][xml]
 * Examples
     - [Mountain][mountain]
     - [Delta][delta]
@@ -25,6 +26,7 @@
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
+[xml]: https://github.com/badlands-model/pyBadlands/wiki/XMLinput
 [mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
 [delta]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/delta/delta.ipynb
 [etopo]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/etopo/etopo.ipynb
