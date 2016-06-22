@@ -5,6 +5,13 @@
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
+* Examples
+    - [Mountain][mountain]
+    - [Delta][delta]
+    - [eTopo][etopo]
+    - [Flexure][flexure]
+    - [Crater][crater]
+    - [Strike-slip][strikeslip]
 * Parallelisation
     - [Improving performance][perf]
     - [Remote model][remote]
@@ -18,6 +25,12 @@
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
+[mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
+[delta]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/delta/delta.ipynb
+[etopo]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/etopo/etopo.ipynb
+[flexure]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/flexure/flexure.ipynb
+[crater]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/crater/crater.ipynb
+[strikeslip]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/strikeslip/strike-slip.ipynb
 [perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
 [remote]: https://github.com/badlands-model/pyBadlands/wiki/How-RemoteModel-works
 [dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
