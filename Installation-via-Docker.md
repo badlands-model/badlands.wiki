@@ -15,6 +15,7 @@ Our Docker Hub page is here:
 Installation instructions for various platforms is provided at Docker Hub:
 [http://docs.docker.com/engine/installation/](http://docs.docker.com/engine/installation/)
 
+On *Windows & OS X*, [Kitematic’s](https://kitematic.com) is a simple installation software which helps you get Docker running on your system and let you control your app containers from a graphical user interface (GUI). Following/reading the information on this page will give you some useful insights on how to use Docker from the command line... The informations given below are adapted from [Underworld2](http://www.underworldcode.org) blog post. 
 
 # Using pyBadlands dockers
 
