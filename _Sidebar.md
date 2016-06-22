@@ -4,7 +4,7 @@
     - [Quick start][quickinstall]
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
-    - [Without Docker OS X][osxinstall]
+    - [OS X local install][osxinstall]
 * Parallelisation
     - [Improving performance][perf]
     - [Remote model][remote]
