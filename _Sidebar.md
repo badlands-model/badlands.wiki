@@ -11,7 +11,7 @@
         * [Delta benchmark][pardelta]
 
 [home]: https://github.com/badlands-model/pyBadlands/wiki
-[dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
+[dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [localinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
 [perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
 [remote]: https://github.com/badlands-model/pyBadlands/wiki/How-RemoteModel-works
