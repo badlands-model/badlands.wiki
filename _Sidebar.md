@@ -5,7 +5,7 @@
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
-* [Input file][xml]
+* [XML input file][xml]
 * Examples
     - [Mountain][mountain]
     - [Delta][delta]
