@@ -1,4 +1,6 @@
-# Complete Badlands XML input file
+# Complete pyBadlands XML input file
+
+In **pyBadlands**, a XML input file is used to set the parameters and conditions which apply to a given simulation. Here we present the complete list of parameters that can be used in the current version of the code.
 
 For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB). 
 
