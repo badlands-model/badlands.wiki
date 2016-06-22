@@ -1,4 +1,4 @@
-# Some notes on pyBadlands model
+# Some notes on pyBadlands
 
 <div align="center">
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/sketch.png" alt="sketch Badlands" title="sketch of Badlands range of models."</img>
