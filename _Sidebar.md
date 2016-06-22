@@ -2,8 +2,9 @@
 * [Home][home]
 * Getting start
     - [Quick start][quickinstall]
-    - [Docker][dockerinstall]
-* [Local installation][localinstall]
+    - [Kitematic Windows & OSX][kitematic]
+    - [Docker Linux][dockerinstall]
+    - [El Capitan local install][osxinstall]
 * Parallelisation
     - [Improving performance][perf]
     - [Remote model][remote]
@@ -14,8 +15,9 @@
 
 [home]: https://github.com/badlands-model/pyBadlands/wiki
 [quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
+[kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
-[localinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
+[osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
 [perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
 [remote]: https://github.com/badlands-model/pyBadlands/wiki/How-RemoteModel-works
 [dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
