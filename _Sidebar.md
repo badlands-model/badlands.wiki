@@ -17,10 +17,9 @@
     - [Crater][crater]
     - [Strike-slip][strikeslip]
 * Parallelisation
-    - [Improving performance][perf]
-    - [Remote model][remote]
     - [Docker parallel][dockpar]
     - [MPI run][mpirun]
+    - [Misc][perf]
     - Benchmarks
         * [Delta benchmark][pardelta]
 
@@ -39,7 +38,6 @@
 [crater]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/crater/crater.ipynb
 [strikeslip]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/strikeslip/strike-slip.ipynb
 [perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
-[remote]: https://github.com/badlands-model/pyBadlands/wiki/How-RemoteModel-works
 [dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
 [pardelta]: https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Delta
