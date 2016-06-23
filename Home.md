@@ -18,7 +18,7 @@ Navigate through the sidebar menu on the top right corner of the page...
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/examples.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
 </div>
 
-## Further information
+## Further information 
 
 A **PDF** containing some notes on how to use **pyBadlands** via Docker, setup initial models and run examples is available through the following:
 
