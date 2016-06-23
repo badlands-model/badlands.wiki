@@ -17,8 +17,8 @@
     - [Crater][crater]
     - [Strike-slip][strikeslip]
 * Parallelisation
-    - [Docker parallel][dockpar]
-    - [MPI run][mpirun]
+    - [in the Docker container][dockpar]
+    - [in a Cluster via MPI][mpirun]
     - [Misc][perf]
     - Benchmarks
         * [Delta benchmark][pardelta]
