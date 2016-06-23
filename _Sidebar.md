@@ -1,11 +1,14 @@
 # Menu
 * [Home][home]
-* Getting start
+* Installation
     - [Quick start][quickinstall]
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
-* [XML input file][xml]
+* Getting start
+    - [XML input][xml]
+    - [Pre-processing][preproc]
+    - [Post-processing][postproc]
 * Examples
     - [Mountain][mountain]
     - [Delta][delta]
@@ -19,7 +22,7 @@
     - [Docker parallel][dockpar]
     - [MPI run][mpirun]
     - Benchmarks
-        + [Delta benchmark][pardelta]
+        * [Delta benchmark][pardelta]
 
 [home]: https://github.com/badlands-model/pyBadlands/wiki
 [quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
@@ -27,6 +30,8 @@
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
 [xml]: https://github.com/badlands-model/pyBadlands/wiki/XMLinput
+[preproc]: https://github.com/badlands-model/pyBadlands/wiki/PreProcessing
+[postproc]: https://github.com/badlands-model/pyBadlands/wiki/PostProcessing
 [mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
 [delta]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/delta/delta.ipynb
 [etopo]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/etopo/etopo.ipynb
