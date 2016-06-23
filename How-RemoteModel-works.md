@@ -2,6 +2,10 @@
 
 This is intended to be completely transparent to you. Ideally, you should be able to substitute RemoteModel for Model and everything will run in parallel with no code changes required.
 
+<div align="center">
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/remote.png" alt="remote Badlands" title="running a remote Model."</img>
+</div>
+
 ## Model?
 
 ```Model``` is a Python class which wraps up all of the operations required to run the **pyBadlands** model. You will normally interact with it through three methods:
