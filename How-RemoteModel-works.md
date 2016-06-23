@@ -1,10 +1,10 @@
-RemoteModel is designed to provide the same interface as Model, except that it wraps up a cluster of remote nodes.
+```RemoteModel``` is designed to provide the same interface as Model, except that it wraps up a cluster of remote nodes.
 
 This is intended to be completely transparent to you. Ideally, you should be able to substitute RemoteModel for Model and everything will run in parallel with no code changes required.
 
 ## Model?
 
-```Model``` is a Python class which wraps up all of the operations required to run the pyBadlands model. You will normally interact with it through three methods:
+```Model``` is a Python class which wraps up all of the operations required to run the **pyBadlands** model. You will normally interact with it through three methods:
 
 * ```__init__()```: initialise the model
 * ```load_xml()```: load an XML configuration file
