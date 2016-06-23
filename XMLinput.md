@@ -1,3 +1,19 @@
+
+## Interacting with pyBadlands 
+
+To run **pyBadlands** from an ipython notebook you will use the ```Model``` Python class.
+
+
+```Model``` class wraps up all of the operations required to run the **pyBadlands** model. You will normally interact with it through three methods:
+
+* ```__init__()```: initialise the model
+* ```load_xml()```: load an XML configuration file
+* ```run_to_time()```: run the model to a specified year
+
+<div align="center">
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/runmodel.png" alt="running pyBadlands" title="running **pyBadlands** from an ipython notebook."</img>
+</div>
+
 # Complete pyBadlands XML input file
 
 In **pyBadlands**, a XML input file is used to set the parameters and conditions which apply to a given simulation. Here we present the complete list of parameters that can be used in the current version of the code.
