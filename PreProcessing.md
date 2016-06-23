@@ -8,7 +8,7 @@
 
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
+    <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
 </div>
 
 
