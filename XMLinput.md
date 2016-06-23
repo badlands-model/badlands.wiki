@@ -17,14 +17,16 @@ For additional information regarding how to set up a **pyBadlands** simulation, 
 - [Filter structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#filter-structure)
 - [Output folder](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#output-folder)
 
-## Grid structure
-
-REQUIRED
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <badlands xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
+## Grid structure
+
+REQUIRED
+
+```xml
     <!-- Regular grid structure -->
     <grid>
         <!-- Digital elevation model file path -->
@@ -390,6 +392,8 @@ OPTIONAL
 ```xml
     <!-- Output folder path -->
     <outfolder>out</outfolder>
+```
 
+```xml
 </badlands>
 ```
