@@ -2,7 +2,7 @@
 
 
 <div align="center">
-    <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
+    <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
 </div>
 
 
