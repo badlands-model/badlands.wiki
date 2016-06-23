@@ -38,6 +38,8 @@ The pre-processing notebooks will help you to create:
 + surface grids for generic ([simple geometrical model](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/topoCreate.ipynb)) and real (based on [etopo1](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/etopoGen.ipynb)) topographic/bathymetric dataset,
 + sea level fluctuations file (using [Haq curve](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/curveHaq.ipynb) or [building your own one](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/seaLevel.ipynb)) to look at the impact of sea-level change on landscape dynamics,
 + horizontal (uplift/subsidence) displacement maps to study landscape response to tectonic forces [notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/topoTec.ipynb). 
-+ [regridding notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/regridInput.ipynb) for refining intial input file
- 
++ [regridding notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/regridInput.ipynb) for refining intial input file.
 
+In addition, it is recommended to go through the Examples and to look at the provided input file to get a better understanding of the input format.
+
+For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB) version of our workshop slides. 
