@@ -9,6 +9,7 @@ _A schematic of 2D landscape evolution model illustrating the main variables and
 
 - some explanations on how to use **pyBadlands** via *Docker* and *Kitematic* on all platforms (OSX, Windows & Linux), 
 - a documentation on how to install **pyBadlands** and the associated dependencies on *Linux* and *OSX*,
+- description of the input file options and some of the post and pre-processing functions,
 - some technical notes regarding the parallelisation and benchmarks that we are currently developing to improve the performance of the code.
 
 Navigate through the sidebar menu on the top right corner of the page...
