@@ -14,12 +14,12 @@ _A schematic of 2D landscape evolution model illustrating the main variables and
 
 Navigate through the sidebar menu on the top right corner of the page...
 
-# Series of examples provided with pyBadlands
+## Series of examples provided with pyBadlands
 
 List of hands-on examples showing the main capabilities of **pyBadlands**.
 
 <div align="center">
-    <img width=700 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
 </div>
 
 ## Further information 
