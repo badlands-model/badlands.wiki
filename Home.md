@@ -19,7 +19,7 @@ Navigate through the sidebar menu on the top right corner of the page...
 List of hands-on examples showing the main capabilities of **pyBadlands**.
 
 <div align="center">
-    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
 </div>
 
 ## Further information 
