@@ -1,5 +1,3 @@
-# Pre-processing
-
 ## pyBadlands-Companion
 
 The [**companion**](https://github.com/badlands-model/pyBadlands-Companion/blob/master/README.md) contains a series of IPython notebooks to perform *post-processing* tasks useful to build **pyBadlands** input files.
