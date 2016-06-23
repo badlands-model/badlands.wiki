@@ -2,7 +2,7 @@
 
 ## Running on Mac OS X and Windows
 
-You can run **pyBadlands** using [Kitematic](https://kitematic.com/), a graphical user interface for running our [Docker container](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). This can be downloaded and installed via the [Docker Toolbox](https://www.docker.com/products/docker-toolbox) for both Mac OS X and Windows. Open Kitematic and create a new **pyBadlands** container by searching for **pyBadlands-demo**. Once the pyBadlands container has been loaded, launch the web preview to access the `pyBadlands/workspace` directory. You can then begin exploring the examples directories. Please see our [blog post](https://github.com/badlands-model/pyBadlands/wiki/Kitematic) for further details.
+You can run **pyBadlands** using [Kitematic](https://kitematic.com/), a graphical user interface for running our [Docker container](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). This can be downloaded and installed via the [Docker Toolbox](https://www.docker.com/products/docker-toolbox) for both Mac OS X and Windows. Open Kitematic and create a new **pyBadlands** container by searching for **pyBadlands-demo**. Once the pyBadlands container has been loaded, launch the web preview to access the `pyBadlands/workspace` directory. You can then begin exploring the examples directories. Please see our [wiki page](https://github.com/badlands-model/pyBadlands/wiki/Kitematic) for further details.
 
 ## Running on Linux
 
