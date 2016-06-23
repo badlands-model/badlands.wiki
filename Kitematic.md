@@ -9,13 +9,13 @@ Docker allows us to provide a single image to our users but not a consistent use
 Launching *Kitematic* for the first time brings up an app-store-like list of available containers. pyBadlands is available through the Docker hub and so can be discovered by searching:
 
 <div align="center">
-    <img width=600 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/kitematic.png" alt="kitematic pyBadlands" title="Run Kitematic and search for pyBadlands."</img>
+    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/kitematic.png" alt="kitematic pyBadlands" title="Run Kitematic and search for pyBadlands."</img>
 </div>
 
 Clicking Create on the `pybadlands-demo` container will automatically download it and launch into the default configuration. This container is tested code from the release branch. If you want a specific version, check out the tags (at the moment we don’t have a history of past releases though !). This container is a rolling build which is updated from the development branch whenever there are changes. You can rename your container from the General / Settings tab which is not such a bad idea if you are using the latest build of a development branch because the container, once created, is an immutable snapshot of that version of the code.
 
 <div align="center">
-    <img width=600 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/runkitematic.png" alt="run kitematic pyBadlands" title="Once pyBadlands is running, you will see a web-preview under the Home tab. In the windows alpha version this will be blank, but clicking on it will open the correct container in your browser."</img>
+    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/runkitematic.png" alt="run kitematic pyBadlands" title="Once pyBadlands is running, you will see a web-preview under the Home tab. In the windows alpha version this will be blank, but clicking on it will open the correct container in your browser."</img>
 </div>
 
 Once pyBadlands is running, you will see a web-preview under the Home tab. In the windows alpha version this will be blank, but clicking on it will open the correct container in your browser.
@@ -33,7 +33,7 @@ It does not make sense to keep all of your own work inside the virtual environme
 This is done through the settings tab of the container
 
 <div align="center">
-    <img width=800 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/volume.png" alt="docker pyBadlands volume" title="Allowing the outside world into the container by mounting a local directory."</img>
+    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/volume.png" alt="docker pyBadlands volume" title="Allowing the outside world into the container by mounting a local directory."</img>
 </div>
 
 When the workspace is set to no folder, all data is written within the container itself. When you choose a folder in the outside world, this is the default workspace which the pyBadlands environment uses. Notebooks can be run from within that directory or its sub-directories and can also be accessed from the standard filesystem. If you have data which you want to share between different containers, you can point them all to some common space. The usual caveats apply though if you have several machines trying to use common files or write to a common directory.
