@@ -20,9 +20,7 @@
     - [Docker container][dockpar]
     - [Cluster via MPI][mpirun]
     - [Misc][perf]
-    - Benchmarks
-        * [Delta benchmark][pardelta]
-
+    
 [home]: https://github.com/badlands-model/pyBadlands/wiki
 [quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
