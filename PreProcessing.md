@@ -2,13 +2,13 @@
 
 The [**companion**](https://github.com/badlands-model/pyBadlands-Companion/blob/master/README.md) contains a series of IPython notebooks to perform *post-processing* tasks useful to build **pyBadlands** input files.
 
-The **Companion** contains a series of notebooks and IPython classes which could be quickly modified to design your own model. It could be use to understand how to develop simple *Python functions* to fit your own needs. The **Companion** source is available on [github](https://github.com/badlands-model/pyBadlands-Companion).
+Each of these notebooks is associated with an *Python classes* which could be quickly modified to design your own model. It could be use to understand how to develop simple *Python functions* to fit your own needs. The **Companion** classes source repository is available via [github](https://github.com/badlands-model/pyBadlands-Companion).
 
 The easiest way to install and run the **Companion** is by installing the [Docker container](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). Some notes on installing the container on your operating system can be found [here](https://github.com/badlands-model/pyBadlands/wiki/Quick-install).  
 
 ## Structure
 
-Each post [notebooks](https://github.com/badlands-model/pyBadlands-Companion/tree/master/pybadlands_companion) is associated with a Python class. We have chosen this structure to give you the transparency and opportunity to:
+Each **Companion** [notebooks](https://github.com/badlands-model/pyBadlands-Companion/tree/master/pybadlands_companion) is associated with a Python class. We have chosen this structure to give you the transparency and opportunity to:
 
 * clearly understand the creation and format of Badlands input file,
 * perform some basic quantitative analyses of Badlands output file,
@@ -18,16 +18,19 @@ If you have any suggestions or if you would like to share your own Badlands temp
 
 ## Gridded input structure
 
+**pyBadlands** main calculations are performed on a *triangular irregular network* (**TIN**). However the code performs its own triangulation based on regularly defined dataset (topography grid, rain maps, tectonic maps...). In that way the user is only required to provide some simple regularly spaced dataset. The only requirement is to follow a specific order for the declaration of each nodes values (XYZ coordinates, precipitation rates, displacement fields, ...).
+ 
 <div align="center">
     <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
 </div>
 
-
+The order starts from the lower left corner to the upper right corner based a row-wise indexing (along the X-axis first) as shown in the figure above. 
 
 <div align="center">
     <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
 </div>
 
+From the regular grid, the **TIN** is then created within **pyBadlands** with a resolution which at max equal to the regular grid resolution provided by the user but which could be down-sampled is the `<resfactor>` is used in the [XML grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure). 
 
 ## Pre-processing notebooks
 
@@ -37,5 +40,4 @@ The pre-processing notebooks will help you to create:
 + horizontal (uplift/subsidence) displacement maps to study landscape response to tectonic forces [notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/topoTec.ipynb). 
 + [regridding notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/regridInput.ipynb) for refining intial input file
  
-
 
