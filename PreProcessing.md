@@ -40,6 +40,8 @@ The pre-processing notebooks will help you to create:
 + horizontal (uplift/subsidence) displacement maps to study landscape response to tectonic forces [notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/topoTec.ipynb). 
 + [regridding notebook](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/regridInput.ipynb) for refining intial input file.
 
+## Further info
+
 In addition, it is recommended to go through the Examples and to look at the provided input file to get a better understanding of the input format.
 
 For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB) version of our workshop slides. 
