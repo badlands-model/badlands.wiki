@@ -6,7 +6,7 @@ This is intended to be completely transparent to you. Ideally, you should be abl
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/remote.png" alt="remote Badlands" title="running a remote Model."</img>
 </div>
 
-## Model?
+## Model class
 
 ```Model``` is a Python class which wraps up all of the operations required to run the **pyBadlands** model. You will normally interact with it through three methods:
 
@@ -18,28 +18,34 @@ This is intended to be completely transparent to you. Ideally, you should be abl
 
 ## Cluster design
 
-RemoteModel uses a master-slave architecture where one master node (running the RemoteModel) controls a number of slave nodes (running the Model proper). 
+```RemoteModel``` uses a master-slave architecture where one master node (running the RemoteModel) controls a number of slave nodes (running the Model proper). 
 
 ## Differences
 
-```__init__``` on RemoteModel expects that an IPython Parallel MPI cluster is already running with profile name 'mpi'. You can change the name of the cluster by passing in a different name for the 'profile' parameter.
+```__init__``` on RemoteModel expects that an [**IPython Parallel MPI cluster**](https://ipython.org/ipython-doc/3/parallel/parallel_process.html) is already running with profile name '**mpi**'. You can change the name of the cluster by passing in a different name for the '**profile**' parameter.
 
 ## Accessing properties of the Model objects
 
-Model keeps a lot of internal state. Unfortunately, that means that the state is spread across the remote nodes and is not easily accessible to the user of the RemoteModel object.
+```Model``` keeps a lot of internal state. Unfortunately, that means that the state is spread across the remote nodes and is not easily accessible to the user of the ```RemoteModel``` object.
 
-If ```remote``` is your RemoteModel object, the IPython Parallel View object is stored in remote._view. You can access the remote nodes through this. The Model object running on the remote nodes is stored in the 'model' variable in the remote namespace. For example, to retrieve the variable 'input' from a remote, you would use something like:
+If ```remote``` is your ```RemoteModel``` object, the **IPython Parallel View** object is stored in ```remote._view```. You can access the remote nodes through this. The Model object running on the remote nodes is stored in the '**model**' variable in the remote namespace. For example, to retrieve the variable '**input**' from a remote, you would use something like:
 
+```
     remoteModel._view['model.input']
+```
 
-This will return the value of 'input' for each of the remote nodes in a list.
+This will return the value of '**input**' for each of the remote nodes in a list.
 
-pyBadlands generally stores the same state on all remote nodes. As a shortcut, RemoteModel will forward any missing attribute accesses to the first remote Model object. You can type something like:
+pyBadlands generally stores the same state on all remote nodes. As a shortcut, ```RemoteModel``` will forward any missing attribute accesses to the first remote Model object. You can type something like:
 
+```
     remote.input
+```
 
 in exactly the same way you would
 
+```
     model.input
+```
 
-and get the same result - assuming that you want node 0. In this way, RemoteModel and Model will behave exactly the same (from the programmer's point of view) most of the time.
+and get the same result - assuming that you want node 0. In this way, ```RemoteModel``` and ```Model``` will behave exactly the same (from the programmer's point of view) most of the time.
