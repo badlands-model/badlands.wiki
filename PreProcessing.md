@@ -30,7 +30,7 @@ The order starts from the lower left corner to the upper right corner based on a
     <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
 </div>
 
-From the regular grid, the **TIN** is then created within **pyBadlands** with a resolution which at max equal to the regular grid resolution provided by the user but which could be down-sampled is the `<resfactor>` is used in the [XML grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure). 
+From the regular grid, the **TIN** is then created within **pyBadlands** with a resolution which is at max equal to the regular grid resolution provided by the user but which could be down-sampled is the `<resfactor>` is used in the [XML grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure). 
 
 ## Pre-processing notebooks
 
