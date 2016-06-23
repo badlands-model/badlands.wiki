@@ -7,8 +7,6 @@ We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right no
 * 160504: in some cases, running a task on one core and broadcasting the result is slightly faster than running the task on all cores
 * 160504: flowNetwork.py::SFD_receivers does a number of Allreduce calls, which accounts of ~20% of total execution time for smaller models. Try combining these.
 
-Ideas:
-
 ## Switch to shared memory
 
 A common operation that MPI is used for is partitioning a numpy array, doing work independently, then recombining the results (usually using the MPI_MAX operation).
