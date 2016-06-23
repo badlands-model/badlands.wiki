@@ -24,7 +24,7 @@ If you have any suggestions or if you would like to share your own Badlands temp
     <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
 </div>
 
-The order starts from the lower left corner to the upper right corner based a row-wise indexing (along the X-axis first) as shown in the figure above. 
+The order starts from the lower left corner to the upper right corner based on a row-wise indexing (along the X-axis first) as shown in the figure above. 
 
 <div align="center">
     <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
