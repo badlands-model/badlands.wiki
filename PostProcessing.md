@@ -19,7 +19,7 @@ If you have any suggestions or if you would like to share your own Badlands temp
 ## pyBadlands output generation
 
 <div align="center">
-    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
+    <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
 </div>
 
 ## Post-processing
