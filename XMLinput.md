@@ -318,7 +318,7 @@ OPTIONAL
         <caerial>0.001</caerial>
         <!-- Marine diffusion coefficient [m2/a] -->
         <cmarine>0.005</cmarine>
-        <!-- Critical slope for non-linear diffusion (optional).
+        <!-- Critical slope for non-linear diffusion needs to be greater than 1. (optional).
              Default is 0 for simple creep.-->
         <cslp>1.</cslp>
     </creep>
