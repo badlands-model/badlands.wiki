@@ -62,9 +62,3 @@ When the stratigraphic structure is turned on in **pyBadlands** it is possible t
 
 - extract a [**cross-section**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/stratalAnalyse.ipynb) and plot stratigraphic layers with systems tracts as well as wheeler diagram
 - create for any given time step a [**3D stratal mesh**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/stratalMesh.ipynb) -- VTK structured grid that could be open with either [**Paraview**](http://www.paraview.org/download/) or Visit.
-
-## Further info
-
-In addition, it is recommended to go through the Examples and to look at the provided input file to get a better understanding of the input format.
-
-For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB) version of our workshop slides.
