@@ -18,16 +18,21 @@ If you have any suggestions or if you would like to share your own Badlands temp
 
 ## pyBadlands output generation
 
+**pyBadlands** uses [HDF5](https://www.hdfgroup.org/HDF5/) library for outputs generation. To read the **h5** files, the code creates a XML schema (*.xmf* files) that tells how the data stored in the H5 files need to be read. Then [**XDMF**](http://www.xdmf.org/) files format provides support for creation of an XML schema file that can be used to tell an application (such as [**Paraview**](http://www.paraview.org/download/) or Visit) how to read and reassemble HDF5 array data into higher level constructs.
+
 <div align="center">
     <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
 </div>
 
-## Post-processing
+Above is a typical structure that you will find in any **pyBadlands** output folder:
 
+- 
+
+## Post-processing
 
 ### Morpho & Hydrometrics analyses
 
-**Morphometrics** refers to quantitative description and analysis of the produced Badlands landforms which could be applied to a particular kind of landform or to drainage basins and large regions. The following suite of geomorphic attributes could be extracted:
+[**Morphometrics**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/Morphometrics.ipynb)  refers to quantitative description and analysis of the produced Badlands landforms which could be applied to a particular kind of landform or to drainage basins and large regions. The following suite of geomorphic attributes could be extracted:
 - gradient: magnitude of maximum gradient
 - horizontal curvature describes convergent or divergent fluxes
 - vertical curvature: positive values describe convex profile curvature, negative values concave profile.
@@ -38,7 +43,7 @@ If you have any suggestions or if you would like to share your own Badlands temp
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/hydro.png" alt="hydro Badlands" title="examples of hydrometrics and morphometrics analyse with pyBadlands."</img>
 </div>
 
-**Hydrometrics** refers to quantitative description and analysis of water surface. We will show how you can extract a particular catchment from a given model and compute for this particular catchment a series of paramters such as:
+[**Hydrometrics**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/Hydrometrics.ipynb) refers to quantitative description and analysis of water surface. We will show how you can extract a particular catchment from a given model and compute for this particular catchment a series of paramters such as:
 - river profile evolution based on main stream elevation and distance to outlet,
 - Peclet number distribution which evaluates the dominant processes shaping the landscape,
 - Chi parameter that characterizes rivers system evolution based on terrain steepness and the arrangement of tributaries,
@@ -52,8 +57,8 @@ If you have any suggestions or if you would like to share your own Badlands temp
 
 When the stratigraphic structure is turned on in **pyBadlands** it is possible to:
 
-- extract a cross-section and plot stratographic layers with systems tracts as well as wheeler diagram
-- create for any given time step a 3D stratal mesh -- VTK structured grid that could be open with either [Paraview](http://www.paraview.org/download/) or Visit.
+- extract a [**cross-section**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/stratalAnalyse.ipynb) and plot stratigraphic layers with systems tracts as well as wheeler diagram
+- create for any given time step a [**3D stratal mesh**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/stratalMesh.ipynb) -- VTK structured grid that could be open with either [**Paraview**](http://www.paraview.org/download/) or Visit.
 
 ## Further info
 
