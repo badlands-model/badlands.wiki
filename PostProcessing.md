@@ -21,12 +21,15 @@ If you have any suggestions or if you would like to share your own Badlands temp
 **pyBadlands** uses [HDF5](https://www.hdfgroup.org/HDF5/) library for outputs generation. To read the **h5** files, the code creates a XML schema (*.xmf* files) that tells how the data stored in the H5 files need to be read. Then [**XDMF**](http://www.xdmf.org/) files format provides support for creation of an XML schema file that can be used to tell an application (such as [**Paraview**](http://www.paraview.org/download/) or Visit) how to read and reassemble HDF5 array data into higher level constructs.
 
 <div align="center">
-    <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
+    <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
 </div>
 
 Above is a typical structure that you will find in any **pyBadlands** output folder:
 
-- 
+- **h5** folder contains the HDF5 data, all the information computed by the model are stored in these files. You will have at least the _tin_ (surface) and _flow_ (stream network) dataset and also the _sed_ (stratigraphy) data if the stratal structure is computed in your simulation.
+- **xmf** folder contains the XML files used to read the H5 files contained in the **h5** folder.
+- the **XML** input file used to build this specific model.
+- two **XDMF** files for the surface (**tin_series.xdmf**) and the flow network (**flow_series.xdmf**) which read the **xmf** files through time. These 2 files are the one you will use to look at your simulation results in either [**Paraview**](http://www.paraview.org/download/) or Visit.
 
 ## Post-processing
 
