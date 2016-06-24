@@ -31,7 +31,7 @@
 
   In order to use pyBadlands, you will need to do this each time you open a terminal.
 
-      source ~/anaconda/bin/activate pybadlands
+      source activate pybadlands
 
 6. Install the remaining Python dependencies
 
