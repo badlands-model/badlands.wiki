@@ -23,7 +23,7 @@
 
   From the command line:
 
-      conda create --name pybadlands jupyter h5py markupsafe numba singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas scipy
+      conda create --name pybadlands jupyter h5py markupsafe numba singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas scipy basemap
 
   This will install most of the Python dependencies.
 
@@ -37,7 +37,7 @@
 
   These packages are not included with Anaconda and must be installed separately.
 
-      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly python-mpltoolkits.basemap
+      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
       pip install ez_setup
       pip install gflex
 
