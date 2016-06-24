@@ -23,7 +23,7 @@
 
   From the command line:
 
-      ~/anaconda/bin/conda create --name pybadlands jupyter h5py markupsafe numba singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas scipy
+      conda create --name pybadlands jupyter h5py markupsafe numba singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas scipy
 
   This will install most of the Python dependencies.
 
