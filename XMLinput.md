@@ -28,6 +28,7 @@ For additional information regarding how to set up a **pyBadlands** simulation, 
 - [Precipitation structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#precipitation-structure)
 - [Stream power law structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#stream-power-law-structure)
 - [Transport capacity structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#transport-capacity-structure)
+- [Erodibility structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#erodibility-structure)
 - [Hillslope structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#hillslope-structure)
 - [Flexural isostasy structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#flexural-isostasy-structure)
 - [Filter structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#filter-structure)
@@ -242,7 +243,6 @@ OPTIONAL
             - stream power law model <sp_law>
             - transport capacity model <tc_law>
     -->
-
     <!-- Stream power law parameters:
          The stream power law is a simplified form of the usual expression of
          sediment transport by water flow, in which the transport rate is assumed
@@ -265,7 +265,9 @@ OPTIONAL
         <n>1.0</n>
         <!-- The erodibility coefficient is scale-dependent and its value depend
               on lithology and mean precipitation rate, channel width, flood
-              frequency, channel hydraulics. -->
+              frequency, channel hydraulics. In case where the erodibility 
+              structure is turned on, this coefficient is applied to the reworked
+              sediments. -->
         <erodibility>1.e-6</erodibility>
     </sp_law>
 ```
@@ -275,7 +277,7 @@ OPTIONAL
 OPTIONAL
 
 ```xml
-    <!-- Transport capacity model parameters:
+<!-- Transport capacity model parameters:
          Limited river carrying capacity law for modelling sediment transport. This
          law is appropriate when modelling erosion/deposition by channelised flow on
          time scale larger than the recurrence time of maximum size flood. -->
@@ -290,7 +292,8 @@ OPTIONAL
         <n>1.0</n>
         <!-- Effective transport efficiency coefficient. For the linear relationship this
               coefficient is adimensional and contains information about lithology and
-              climate. -->
+              climate. In case where the erodibility structure is turned on, 
+              this coefficient is applied to the reworked sediments. -->
         <transport>5.e-2</transport>
         <!-- A maximum time step used to perform erosion / deposition laws [a].
               Usually this time step is set close to 10 for landscape evolution
@@ -302,6 +305,20 @@ OPTIONAL
         <!-- Length scale for erosion in bedrock channels [m]. -->
         <bscale>100e3</bscale>
     </tc_law>
+```
+
+
+## Erodibility structure
+
+OPTIONAL
+
+```xml
+    <!-- Erodibility structure
+         This option allows you to specify different erodibility values either on the surface
+         or within an initial stratigraphic layers. -->
+    <erodibility>
+
+    </erodibility>
 ```
 
 ## Hillslope structure
