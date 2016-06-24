@@ -53,7 +53,7 @@ If you have any suggestions or if you would like to share your own Badlands temp
 When the stratigraphic structure is turned on in **pyBadlands** it is possible to:
 
 - extract a cross-section and plot stratographic layers with systems tracts as well as wheeler diagram
-- create for any given time step a 3D stratal mesh -- VTK structured grid that could be open with either Paraview or Visit.
+- create for any given time step a 3D stratal mesh -- VTK structured grid that could be open with either [Paraview](http://www.paraview.org/download/) or Visit.
 
 ## Further info
 
