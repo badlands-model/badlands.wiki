@@ -61,7 +61,7 @@
 
 When you want to enter the pyBadlands environment, from the terminal:
 
-    ~/anaconda/bin/activate pybadlands
+    source activate pybadlands
 
 ## Examples
 
