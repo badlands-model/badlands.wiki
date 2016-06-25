@@ -317,7 +317,7 @@ OPTIONAL
     <!-- Erodibility structure
          This option allows you to specify different erodibility values either on the surface
          or within a number of initial stratigraphic layers. -->
-    <erodibility>
+    <erocoeff>
         <!-- Number of erosion layers: 
             - use 0 if you only want to specify a surface erodibility map.
             - otherwise specify the number of layers you want to define. -->
@@ -353,7 +353,7 @@ OPTIONAL
             <!-- Variable thicknesses for the considered layer [m]. -->
             <thmap>data/thlay4.csv</thmap>
         </erolay> 
-    </erodibility>
+    </erocoeff>
 ```
 
 ## Hillslope structure
