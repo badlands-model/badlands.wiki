@@ -2,6 +2,11 @@ If you need help getting started with Artemis, there are regular training course
 
 Like for OS X, we use Anaconda to simplify installation of dependencies.
 
+1. Activate the software that pyBadlands depends on.
+
+        module purge  # Clear your environment
+        module load openmpi-gcc/1.10.3  # used by mpi4py
+
 1. Install Anaconda
 
         wget http://repo.continuum.io/archive/Anaconda2-4.1.0-Linux-x86_64.sh
