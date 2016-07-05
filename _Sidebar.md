@@ -23,6 +23,7 @@
     - [Misc][perf]
     
 [home]: https://github.com/badlands-model/pyBadlands/wiki
+[artemisinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-on-the-Artemis-HPC
 [quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
