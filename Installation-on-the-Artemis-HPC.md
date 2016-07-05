@@ -1,31 +1,51 @@
+If you need help getting started with Artemis, there are regular training courses and course notes at the bottom of http://sydney.edu.au/research_support/hpc/training/index.shtml .
+
 1. Activate the software that pyBadlands depends on.
 
-        module load python/2.7.10
+        module purge  # Clear your environment
+        module load python/2.7.10  # pyBadlands runs on Python 2.7
+        module load cmake/3.4.0  # LLVM requires CMake for compilation
+        module load gcc/6.1.0  # LLVM requires newer gcc than default
 
-1. Create a virtualenv to work in
+2. Install LLVM
+
+        wget http://llvm.org/releases/3.8.0/llvm-3.8.0.src.tar.xz
+        tar xvfJ llvm-3.8.0.src.tar.xz
+        mkdir llvmbuild
+        cd llvmbuild
+        CC=gcc cmake ../llvm-3.8.0.src
+
+3. Create a virtualenv to work in
 
         virtualenv pybadlands-env
 
-2. Activate the virtualenv
+4. Activate the virtualenv
+
+You need to rerun this anytime you want to use the pyBadlands Python environment.
 
         source pybadlands-env/bin/activate
 
-2. Install Python dependencies
+5. Install Python dependencies
+
+Compilation will take a while.
+
+        pip install --upgrade pip
+        pip install enum34
 
   ...
 
-3. Check out pyBadlands and Companion
+6. Check out pyBadlands and Companion
 
       git clone https://github.com/badlands-model/pyBadlands.git
       git clone https://github.com/badlands-model/pyBadlands-Companion.git
 
-4. Compile pyBadlands
+7. Compile pyBadlands
 
       cd pyBadlands/pyBadlands/libUtils
       make
       cd -
 
-5. Install pyBadlands and pyBadlands-Companion
+8. Install pyBadlands and pyBadlands-Companion
 
       pip install -e pyBadlands
       pip install -e pyBadlands-Companion
