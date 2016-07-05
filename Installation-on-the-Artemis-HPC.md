@@ -5,7 +5,7 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
 1. Activate the software that pyBadlands depends on.
 
         module purge  # Clear your environment
-        module load openmpi-gcc/1.10.3  # used by mpi4py
+        module load openmpi-gcc/1.10.3  # used to install mpi4py
 
 1. Install Anaconda
 
