@@ -17,6 +17,7 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
 
   In order to use pyBadlands, you will need to do this each time you open a terminal.
 
+        export PATH=/home/your_unikey/anaconda2/bin:$PATH
         source activate pybadlands
 
 4. Install the remaining Python dependencies
