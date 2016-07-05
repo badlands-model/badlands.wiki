@@ -1,52 +1,44 @@
 If you need help getting started with Artemis, there are regular training courses and course notes at the bottom of http://sydney.edu.au/research_support/hpc/training/index.shtml .
 
-1. Activate the software that pyBadlands depends on.
+Like for OS X, we use Anaconda to simplify installation of dependencies.
 
-        module purge  # Clear your environment
-        module load python/2.7.10  # pyBadlands runs on Python 2.7
-        module load cmake/3.4.0  # LLVM requires CMake for compilation
-        module load gcc/6.1.0  # LLVM requires newer gcc than default
+1. Install Anaconda
 
-2. Install LLVM
+        wget http://repo.continuum.io/archive/Anaconda2-4.1.0-Linux-x86_64.sh
+        bash ~/Downloads/Anaconda2-4.0.0-MacOSX-x86_64.sh
 
-        wget http://llvm.org/releases/3.8.0/llvm-3.8.0.src.tar.xz
-        tar xvfJ llvm-3.8.0.src.tar.xz
-        mkdir llvmbuild
-        cd llvmbuild
-        CC=gcc cmake ../llvm-3.8.0.src
-        cmake --build .
+I chose not to install to ```.bashrc```, but it's up to you.
 
-3. Create a virtualenv to work in
+2. Set up Anaconda environment and install packages
 
-        virtualenv pybadlands-env
+        conda create --name pybadlands jupyter h5py markupsafe numba singledispatch backports_abc certifi jsonschema ipyparallel path.py matplotlib pandas scipy basemap
 
-4. Activate the virtualenv
+3. Activate the Anaconda environment
 
-You need to rerun this anytime you want to use the pyBadlands Python environment.
+In order to use pyBadlands, you will need to do this each time you open a terminal.
 
-        source pybadlands-env/bin/activate
+        source activate pybadlands
 
-5. Install Python dependencies
+4. Install the remaining Python dependencies
 
-Compilation will take a while.
+These packages are not included with Anaconda and must be installed separately.
 
-        pip install --upgrade pip
-        pip install enum34
+        pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
+        pip install ez_setup
+        pip install gflex
 
-  ...
-
-6. Check out pyBadlands and Companion
+5. Check out pyBadlands and Companion
 
       git clone https://github.com/badlands-model/pyBadlands.git
       git clone https://github.com/badlands-model/pyBadlands-Companion.git
 
-7. Compile pyBadlands
+6. Compile pyBadlands
 
       cd pyBadlands/pyBadlands/libUtils
       make
       cd -
 
-8. Install pyBadlands and pyBadlands-Companion
+7. Install pyBadlands and pyBadlands-Companion
 
       pip install -e pyBadlands
       pip install -e pyBadlands-Companion
