@@ -1,10 +1,14 @@
 1. Activate the software that pyBadlands depends on.
 
-      module load python/2.7.10
+        module load python/2.7.10
 
 1. Create a virtualenv to work in
 
-  ...
+        virtualenv pybadlands-env
+
+2. Activate the virtualenv
+
+        source pybadlands-env/bin/activate
 
 2. Install Python dependencies
 
@@ -30,7 +34,7 @@
 
 When you want to enter the pyBadlands environment, from the terminal:
 
-    source activate pybadlands
+    source activate pybadlands-env
 
 ## Examples
 
