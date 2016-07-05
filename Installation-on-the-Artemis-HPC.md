@@ -22,16 +22,16 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
 
   In order to use pyBadlands, you will need to do this each time you open a terminal.
 
-        export PATH=/home/your_unikey/anaconda2/bin:$PATH
-        source activate pybadlands
+      export PATH=/home/your_unikey/anaconda2/bin:$PATH
+      source activate pybadlands
 
 4. Install the remaining Python dependencies
 
   These packages are not included with Anaconda and must be installed separately.
 
-        pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
-        pip install ez_setup
-        pip install gflex
+      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
+      pip install ez_setup
+      pip install gflex
 
 5. Check out pyBadlands and Companion
 
