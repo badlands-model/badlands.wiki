@@ -35,19 +35,19 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
 
 5. Check out pyBadlands and Companion
 
-      git clone https://github.com/badlands-model/pyBadlands.git
-      git clone https://github.com/badlands-model/pyBadlands-Companion.git
+        git clone https://github.com/badlands-model/pyBadlands.git
+        git clone https://github.com/badlands-model/pyBadlands-Companion.git
 
 6. Compile pyBadlands
 
-      cd pyBadlands/pyBadlands/libUtils
-      make
-      cd -
+        cd pyBadlands/pyBadlands/libUtils
+        make
+        cd -
 
 7. Install pyBadlands and pyBadlands-Companion
 
-      pip install -e pyBadlands
-      pip install -e pyBadlands-Companion
+        pip install -e pyBadlands
+        pip install -e pyBadlands-Companion
 
 ## Usage
 
