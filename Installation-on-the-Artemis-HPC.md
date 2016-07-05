@@ -7,7 +7,7 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
         wget http://repo.continuum.io/archive/Anaconda2-4.1.0-Linux-x86_64.sh
         bash ~/Downloads/Anaconda2-4.0.0-MacOSX-x86_64.sh
 
-I chose not to install to ```.bashrc```, but it's up to you.
+  I chose not to install to ```.bashrc```, but it's up to you.
 
 2. Set up Anaconda environment and install packages
 
@@ -15,13 +15,13 @@ I chose not to install to ```.bashrc```, but it's up to you.
 
 3. Activate the Anaconda environment
 
-In order to use pyBadlands, you will need to do this each time you open a terminal.
+  In order to use pyBadlands, you will need to do this each time you open a terminal.
 
         source activate pybadlands
 
 4. Install the remaining Python dependencies
 
-These packages are not included with Anaconda and must be installed separately.
+  These packages are not included with Anaconda and must be installed separately.
 
         pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
         pip install ez_setup
