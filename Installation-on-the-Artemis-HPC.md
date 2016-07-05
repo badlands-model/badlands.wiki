@@ -1,5 +1,7 @@
 If you need help getting started with Artemis, there are regular training courses and course notes at the bottom of http://sydney.edu.au/research_support/hpc/training/index.shtml .
 
+## Installation
+
 Like for OS X, we use Anaconda to simplify installation of dependencies.
 
 1. Activate the software that pyBadlands depends on.
@@ -53,7 +55,8 @@ Like for OS X, we use Anaconda to simplify installation of dependencies.
 
 When you want to enter the pyBadlands environment, from the terminal:
 
-    source activate pybadlands-env
+    export PATH=/home/your_unikey/anaconda2/bin:$PATH
+    source activate pybadlands
 
 ## Examples
 
