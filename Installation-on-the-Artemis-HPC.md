@@ -14,6 +14,7 @@ If you need help getting started with Artemis, there are regular training course
         mkdir llvmbuild
         cd llvmbuild
         CC=gcc cmake ../llvm-3.8.0.src
+        cmake --build .
 
 3. Create a virtualenv to work in
 
