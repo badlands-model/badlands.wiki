@@ -60,10 +60,17 @@ When you want to enter the pyBadlands environment, from the terminal:
 
 ## Examples
 
-Once the pyBadlands environment is active, you can run the example notebooks like so:
+Run a short command line test like so:
 
     cd pyBadlands/Examples
-    LD_LIBRARY_PATH=<absolute path to your installation>/pyBadlands/pyBadlands/libUtils/ jupyter notebook
+    LD_LIBRARY_PATH=/home/your_unikey/pyBadlands/pyBadlands/libUtils/ python mpi_example.py 5000
+
+Don't worry about the MPI warnings at this stage.
+
+You can also run notebooks:
+
+    cd pyBadlands/Examples
+    LD_LIBRARY_PATH=/home/your_unikey/pyBadlands/pyBadlands/libUtils/ jupyter notebook
 
 As there is no GUI environment, you can access your notebook through an SSH tunnel. For example:
 
