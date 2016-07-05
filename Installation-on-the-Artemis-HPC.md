@@ -1,3 +1,7 @@
+1. Activate the software that pyBadlands depends on.
+
+      module load python/2.7.10
+
 1. Create a virtualenv to work in
 
   ...
