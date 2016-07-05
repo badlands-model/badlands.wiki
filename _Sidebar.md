@@ -5,6 +5,7 @@
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
+    - [Artemis HPC][artemisinstall]
 * Getting start
     - [XML input][xml]
     - [Pre-processing][preproc]
