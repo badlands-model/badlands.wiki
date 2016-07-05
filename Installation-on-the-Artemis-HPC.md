@@ -76,7 +76,7 @@ As there is no GUI environment, you can access your notebook through an SSH tunn
 
     ssh your_unikey@hpc.sydney.edu.au -L8888:localhost:8888
 
-will map port 8888 on the HPC login node to ```localhost:8888``` on your computer. You can then open http://localhost:8888 to work with the notebook. Do some quick tests to ensure that your model is running correctly, but don't spend too long; if you put excessive load on the login nodes you will be kicked off.
+will map port 8888 on the HPC login node to ```localhost:8888``` on your computer. You can then open [http://localhost:8888](http://localhost:8888) to work with the notebook. Do some quick tests to ensure that your model is running correctly, but don't spend too long; if you put excessive load on the login nodes you will be kicked off.
 
 ## Running a batch job
 
