@@ -80,4 +80,41 @@ will map port 8888 on the HPC login node to ```localhost:8888``` on your compute
 
 ## Running a batch job
 
-TODO
+Here's a sample PBS script that will run ```mpi_example.py``` across four CPUs. To use it:
+
+* Save it to ```pybadlands.pbs```
+* Adjust YOUR_PROJECT_NAME_HERE and YOUR_UNIKEY_HERE to suit you and your project
+* Queue it with ```qsub pybadlands.pbs```
+
+    #!/bin/bash
+    
+    # The name of the job, up to 15 characters in length.
+    #PBS -N pyBadlandsTest
+    
+    # Project
+    #PBS -P YOUR_PROJECT_HERE
+    
+    # 4 CPUs
+    #PBS -l ncpus=4
+    
+    # 5 minute time limit
+    #PBS -l walltime=0:5:0
+    
+    # 1GB of memory per process
+    #PBS -l pmem=1gb
+
+    UNIKEY=YOUR_UNIKEY_HERE
+    
+    # set up environment
+    module load openmpi-gcc/1.10.3
+    export PATH=/home/$UNIKEY/anaconda2/bin:$PATH
+    source activate pybadlands
+    
+    cd $PBS_O_WORKDIR
+    cd pyBadlands/Examples
+    
+    LD_LIBRARY_PATH=$PBS_O_WORKDIR/pyBadlands/pyBadlands/libUtils/
+    
+    # Launching the job!
+    mpiexec python mpi_example.py 10000
+    
