@@ -83,7 +83,7 @@ will map port 8888 on the HPC login node to ```localhost:8888``` on your compute
 Here's a sample PBS script that will run ```mpi_example.py``` across four CPUs. To use it:
 
 * Save it to ```pybadlands.pbs```
-* Adjust YOUR_PROJECT_NAME_HERE and YOUR_UNIKEY_HERE to suit you and your project
+* Adjust ```YOUR_PROJECT_NAME_HERE``` and ```YOUR_UNIKEY_HERE``` to suit you and your project
 * Queue it with ```qsub pybadlands.pbs```
 
         #!/bin/bash
