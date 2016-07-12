@@ -95,7 +95,7 @@ Here's a sample PBS script that will run ```mpi_example.py``` across four CPUs. 
         #PBS -P YOUR_PROJECT_HERE
     
         # 4 CPUs
-        #PBS -l ncpus=4
+        #PBS -l select=4:ncpus=1
     
         # 5 minute time limit
         #PBS -l walltime=0:5:0
