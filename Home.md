@@ -34,4 +34,10 @@ For pre- & post-processing it is also recommended to use the:
 
 ## Some questions?
 
-If you come accross a bug or if you need some help compiling or using the code, [drop us a line](mailto:tristan.salles@sydney.edu.au).
+
+### Reporting  
+
+If you come accross a bug or if you need some help compiling or using the code: 
+
+- you can subscribe to our [mailing list](http://mailman.sydney.edu.au/mailman/listinfo/badlands).
+- you can [drop us a line](mailto:tristan.salles@sydney.edu.au).
