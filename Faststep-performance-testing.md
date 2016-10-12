@@ -6,7 +6,7 @@ Testing:
 
 | Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Faststep problems |
 | --- | --- | --- | --- | --- | --- |
-| crater |     |     |     |     |   |
+| crater | 50000 |     |     |     |   |
 | delta |     |     |     |     |   |
 | etopo |     |     |     |     |   |
 | flexure |     |     |     |     |   |
