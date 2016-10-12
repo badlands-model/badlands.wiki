@@ -9,7 +9,7 @@ Faststep at this stage is mostly Python and has not been profiled; we're checkin
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | crater | 50000 | 202, 196 | 221 | hillslope CFL | 70 |  | |
 | delta | 150000 | 92 | 571 | hillslope CFL | 250 | | significant undersea sediment discards |
-| etopo | 20000 | 252 |     |     |   | |
+| etopo | 20000 | 252 | 20 | hillslope CFL | 3125 | | significant undersea sediment discards |
 | flexure |     |     |     |     |   | |
 | HRtest |     |     |     |     |   | |
 | mountain |     |     |     |     |   | |
