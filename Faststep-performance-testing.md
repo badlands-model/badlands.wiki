@@ -7,7 +7,7 @@ Faststep at this stage is mostly Python and has not been profiled; we're checkin
 
 | Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Results correct? | Faststep problems |
 | --- | --- | --- | --- | --- | --- | --- |
-| crater | 50000 | 201.58, 196.36 |     | hillslope CFL |  | |
+| crater | 50000 | 201.58, 196.36 | 220.66 | hillslope CFL |  | needs profiling |
 | delta |     |     |     |     |   | |
 | etopo |     |     |     |     |   | |
 | flexure |     |     |     |     |   | |
