@@ -5,10 +5,10 @@ Testing:
 
 Faststep at this stage is mostly Python and has not been profiled; we're checking for correctness, not performance. All single core on bgh6.
 
-| Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Results correct? | Faststep problems |
-| --- | --- | --- | --- | --- | --- | --- |
-| crater | 50000 | 201.58, 196.36 | 220.66 | hillslope CFL |  | needs profiling |
-| delta | 150000 | 92.20 |     |     |   | |
+| Test | Years | FORTRAN time | FS time | FS limitation reason | FS dt | Results correct? | FS problems |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| crater | 50000 | 202, 196 | 220.66 | hillslope CFL | 70 |  | needs profiling |
+| delta | 150000 | 92 | 571 |    | 250 | | |
 | etopo |     |     |     |     |   | |
 | flexure |     |     |     |     |   | |
 | HRtest |     |     |     |     |   | |
