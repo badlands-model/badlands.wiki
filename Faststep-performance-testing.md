@@ -5,12 +5,12 @@ Testing:
 
 All single core on bgh6.
 
-| Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Faststep problems |
-| --- | --- | --- | --- | --- | --- |
-| crater | 50000 | 201.58, 196.36 |     | hillslope CFL |   |
-| delta |     |     |     |     |   |
-| etopo |     |     |     |     |   |
-| flexure |     |     |     |     |   |
-| HRtest |     |     |     |     |   |
-| mountain |     |     |     |     |   |
-| strikeslip |     |     |     |     |   |
+| Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Results correct? | Faststep problems |
+| --- | --- | --- | --- | --- | --- | --- |
+| crater | 50000 | 201.58, 196.36 |     | hillslope CFL |  | |
+| delta |     |     |     |     |   | |
+| etopo |     |     |     |     |   | |
+| flexure |     |     |     |     |   | |
+| HRtest |     |     |     |     |   | |
+| mountain |     |     |     |     |   | |
+| strikeslip |     |     |     |     |   | |
