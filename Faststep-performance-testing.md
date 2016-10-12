@@ -7,7 +7,7 @@ All single core on bgh6.
 
 | Test | Years | FORTRAN time | Faststep time | Faststep limitation reason | Faststep problems |
 | --- | --- | --- | --- | --- | --- |
-| crater | 50000 | 201.58 |     |     |   |
+| crater | 50000 | 201.58, 196.36 |     |     |   |
 | delta |     |     |     |     |   |
 | etopo |     |     |     |     |   |
 | flexure |     |     |     |     |   |
