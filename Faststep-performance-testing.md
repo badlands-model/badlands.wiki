@@ -7,8 +7,8 @@ Faststep at this stage is mostly Python and has not been profiled; we're checkin
 
 | Test | Years | FORTRAN time | FS time | FS limitation reason | FS dt | Results correct? | FS problems |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| crater | 50000 | 202, 196 | 220.66 | hillslope CFL | 70 |  | needs profiling |
-| delta | 150000 | 92 | 571 | hillslope CFL | 250 | | |
+| crater | 50000 | 202, 196 | 220.66 | hillslope CFL | 70 |  | |
+| delta | 150000 | 92 | 571 | hillslope CFL | 250 | | significant undersea sediment discards |
 | etopo |     |     |     |     |   | |
 | flexure |     |     |     |     |   | |
 | HRtest |     |     |     |     |   | |
