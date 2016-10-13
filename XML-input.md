@@ -20,19 +20,19 @@ In **pyBadlands**, a XML input file is used to set the parameters and conditions
 
 For additional information regarding how to set up a **pyBadlands** simulation, you can download the following [PDF](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB). 
 
-- [Grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure)
-- [Time structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#time-structure)
-- [Stratal structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#stratal-structure)
-- [Sea-level structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#sea-level-structure)
-- [Tectonic structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#tectonic-structure)
-- [Precipitation structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#precipitation-structure)
-- [Stream power law structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#stream-power-law-structure)
-- [Transport capacity structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#transport-capacity-structure)
-- [Erodibility structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#erodibility-structure)
-- [Hillslope structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#hillslope-structure)
-- [Flexural isostasy structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#flexural-isostasy-structure)
-- [Filter structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#filter-structure)
-- [Output folder](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#output-folder)
+- [Grid structure](#grid-structure)
+- [Time structure](#time-structure)
+- [Stratal structure](#stratal-structure)
+- [Sea-level structure](#sea-level-structure)
+- [Tectonic structure](#tectonic-structure)
+- [Precipitation structure](#precipitation-structure)
+- [Stream power law structure](#stream-power-law-structure)
+- [Transport capacity structure](#transport-capacity-structure)
+- [Erodibility structure](#erodibility-structure)
+- [Hillslope structure](#hillslope-structure)
+- [Flexural isostasy structure](#flexural-isostasy-structure)
+- [Filter structure](#filter-structure)
+- [Output folder](#output-folder)
 
 
 ```xml
@@ -40,7 +40,7 @@ For additional information regarding how to set up a **pyBadlands** simulation, 
 <badlands xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 ```
 
-## Grid structure
+## Grid structure <a name="grid-structure"></a>
 
 REQUIRED
 
@@ -63,7 +63,7 @@ REQUIRED
     </grid>
 ```
 
-## Time structure
+## Time structure <a name="time-structure"></a>
 
 REQUIRED
 
@@ -88,7 +88,7 @@ REQUIRED
     </time>
 ```
 
-## Stratal structure
+## Stratal structure <a name="stratal-structure"></a>
 
 OPTIONAL
 
@@ -115,7 +115,7 @@ OPTIONAL
     </strata>
 ```
 
-## Sea-level structure
+## Sea-level structure <a name="sea-level-structure"></a>
 
 OPTIONAL
 
@@ -132,7 +132,7 @@ OPTIONAL
     </sea>
 ```
 
-## Tectonic structure
+## Tectonic structure <a name="tectonic-structure"></a>
 
 OPTIONAL
 
@@ -167,7 +167,7 @@ OPTIONAL
     </tectonic>
 ```
 
-## Precipitation structure
+## Precipitation structure <a name="precipitation-structure"></a>
 
 OPTIONAL
 
@@ -237,7 +237,7 @@ OPTIONAL
     </precipitation>
 ```
 
-## Stream power law structure
+## Stream power law structure <a name="stream-power-law-structure"></a>
 
 OPTIONAL
 
@@ -276,7 +276,7 @@ OPTIONAL
     </sp_law>
 ```
 
-## Transport capacity structure
+## Transport capacity structure <a name="transport-capacity-structure"></a>
 
 OPTIONAL
 
@@ -312,7 +312,7 @@ OPTIONAL
 ```
 
 
-## Erodibility structure
+## Erodibility structure <a name="erodibility-structure"></a>
 
 OPTIONAL
 
@@ -358,7 +358,7 @@ OPTIONAL
     </erocoeff>
 ```
 
-## Hillslope structure
+## Hillslope structure  <a name="hillslope-structure"></a>
 
 OPTIONAL
 
@@ -378,7 +378,7 @@ OPTIONAL
     </creep>
 ```
 
-## Flexural isostasy structure
+## Flexural isostasy structure <a name="flexural-isostasy-structure"></a>
 
 OPTIONAL
 
@@ -438,7 +438,7 @@ OPTIONAL
     </flexure>
 ```
 
-## Filter structure
+## Filter structure <a name="filter-structure"></a>
 
 OPTIONAL
 
@@ -462,7 +462,7 @@ OPTIONAL
     </filter>
 ```
 
-## Output folder
+## Output folder <a name="output-structure"></a>
 
 ```xml
     <!-- Output folder path -->
