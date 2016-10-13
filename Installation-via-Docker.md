@@ -2,7 +2,7 @@
 
 Dockers allow developers to create completely self contained, ready to use, portable applications. They are similar to virtual machines, but there are a number of key differences that make the docker system lighter than traditional VMs. In particular, if you are using Linux, a docker container (i.e. a running docker instance) will directly leverage the existing operating system (live in memory), so there is no need for a secondary virtual OS (and the overhead it brings). For users on Mac OS X or Windows, a traditional VM is required to run in the background for the docker instance to utilise, though this is setup and launched automatically.
 
-The other key benefit is the [Docker Hub](https://hub.docker.com/) ecosystem. This service provides two key functions:
+The other key benefit is the [Docker Hub](http://www.docker.com/products/overview) ecosystem. This service provides two key functions:
 
 - **Automated Builds**: Whenever a change is made to the pyBadlands repositories, this triggers the generation of a new docker image build at Docker Hub. The build is created by taking a fresh Linux image (Ubuntu), installing pyBadlands’s dependencies, and then downloading and compiling pyBadlands.
 - **Image Publication**: Once the automated build process is complete, the fully baked image is made available at Docker Hub. Users can obtain this image directly via the command line (see below). This allows users to obtain the very latest development version of the code immediately, and to update trivially. Stable versions of the code will also be made available (soon), and can easily be selected at the command line.
@@ -15,7 +15,7 @@ Our Docker Hub page is here:
 Installation instructions for various platforms is provided at Docker Hub:
 [http://docs.docker.com/engine/installation/](http://docs.docker.com/engine/installation/)
 
-On *Windows & OS X*, [Kitematic’s](https://kitematic.com) is a simple installation software which helps you get Docker running on your system and let you control your app containers from a graphical user interface (GUI). Following/reading the information on this page will give you some useful insights on how to use Docker from the command line... The information given below are adapted from [Underworld2](http://www.underworldcode.org) blog post. 
+On *Windows & OS X*, [Kitematic’s](http://www.docker.com/products/overview) is a simple installation software which helps you get Docker running on your system and let you control your app containers from a graphical user interface (GUI). Following/reading the information on this page will give you some useful insights on how to use Docker from the command line... The information given below are adapted from [Underworld2](http://www.underworldcode.org) blog post. 
 
 # Using pyBadlands dockers
 
