@@ -462,7 +462,7 @@ OPTIONAL
     </filter>
 ```
 
-## Output folder <a name="output-structure"></a>
+## Output folder <a name="output-folder-structure"></a>
 
 ```xml
     <!-- Output folder path -->
