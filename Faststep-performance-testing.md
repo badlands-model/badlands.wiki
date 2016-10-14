@@ -13,4 +13,4 @@ Faststep at this stage is mostly Python and has not been profiled; we're checkin
 | flexure | 200000 | 46 | 85 | hillslope CFL | 6250 | | significant undersea sediment discards |
 | HRtest | 100 | 385 | 449 | display interval (20->96) | 20 | |
 | mountain | 10000000 | 32 | 30 | flow CFL | 5600 | | |
-| strikeslip | 50000 | 109 | | hillslope CFL | | 2.8/50/500 (display) |   | tiny hillslope CFL? limited by display at the end |
+| strikeslip | 50000 | 109 | | hillslope CFL | 2.8/50/500 (display) |   | tiny hillslope CFL? limited by display at the end |
