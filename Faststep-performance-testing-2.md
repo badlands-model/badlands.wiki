@@ -11,7 +11,7 @@ Since 'testing 1', there have been  improvements to the undersea deposition algo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | crater | 50000 |196 | 212 | hillslope CFL | 77 | |
 | delta | 150000 | 92 | 1125 | hillslope CFL | 250 | |
-| etopo | 20000 | 252 | 
+| etopo | 20000 | 252 | 35 | hillslope/display | 1875/3125 | |
 | flexure | 200000 | 46 | 
 | HRtest | 100 | 385 | 
 | mountain | 10000000 | 32 | 
