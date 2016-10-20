@@ -9,7 +9,7 @@ Since 'testing 1', there have been  improvements to the undersea deposition algo
 
 | Test | Years | FORTRAN time | FS time | FS limitation reason | FS dt | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| crater | 50000 |196 | 
+| crater | 50000 |196 | 212 | hillslope CFL | 77 | |
 | delta | 150000 | 92 | 
 | etopo | 20000 | 252 | 
 | flexure | 200000 | 46 | 
