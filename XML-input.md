@@ -40,7 +40,7 @@ For additional information regarding how to set up a **pyBadlands** simulation, 
 <badlands xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 ```
 
-## Grid structure <a name="grid-structure"></a>
+## <a name="grid-structure"></a> Grid structure
 
 REQUIRED
 
@@ -63,7 +63,7 @@ REQUIRED
     </grid>
 ```
 
-## Time structure <a name="time-structure"></a>
+## <a name="time-structure"></a> Time structure
 
 REQUIRED
 
@@ -88,7 +88,7 @@ REQUIRED
     </time>
 ```
 
-## Stratal structure <a name="stratal-structure"></a>
+## <a name="stratal-structure"></a> Stratal structure
 
 OPTIONAL
 
@@ -115,7 +115,7 @@ OPTIONAL
     </strata>
 ```
 
-## Sea-level structure <a name="sea-level-structure"></a>
+## <a name="sea-level-structure"></a> Sea-level structure
 
 OPTIONAL
 
@@ -132,7 +132,7 @@ OPTIONAL
     </sea>
 ```
 
-## Tectonic structure <a name="tectonic-structure"></a>
+## <a name="tectonic-structure"></a> Tectonic structure
 
 OPTIONAL
 
@@ -167,7 +167,7 @@ OPTIONAL
     </tectonic>
 ```
 
-## Precipitation structure <a name="precipitation-structure"></a>
+## <a name="precipitation-structure"></a> Precipitation structure
 
 OPTIONAL
 
@@ -237,7 +237,7 @@ OPTIONAL
     </precipitation>
 ```
 
-## Stream power law structure <a name="stream-power-law-structure"></a>
+## <a name="stream-power-law-structure"></a> Stream power law structure
 
 OPTIONAL
 
@@ -276,7 +276,7 @@ OPTIONAL
     </sp_law>
 ```
 
-## Transport capacity structure <a name="transport-capacity-structure"></a>
+## <a name="transport-capacity-structure"></a> Transport capacity structure
 
 OPTIONAL
 
@@ -312,7 +312,7 @@ OPTIONAL
 ```
 
 
-## Erodibility structure <a name="erodibility-structure"></a>
+## <a name="erodibility-structure"></a> Erodibility structure
 
 OPTIONAL
 
@@ -358,7 +358,7 @@ OPTIONAL
     </erocoeff>
 ```
 
-## Hillslope structure  <a name="hillslope-structure"></a>
+## <a name="hillslope-structure"></a> Hillslope structure
 
 OPTIONAL
 
@@ -378,7 +378,7 @@ OPTIONAL
     </creep>
 ```
 
-## Flexural isostasy structure <a name="flexural-isostasy-structure"></a>
+## <a name="flexural-isostasy-structure"></a> Flexural isostasy structure
 
 OPTIONAL
 
@@ -438,7 +438,7 @@ OPTIONAL
     </flexure>
 ```
 
-## Filter structure <a name="filter-structure"></a>
+## <a name="filter-structure"></a> Filter structure
 
 OPTIONAL
 
@@ -462,7 +462,7 @@ OPTIONAL
     </filter>
 ```
 
-## Output folder <a name="output-folder-structure"></a>
+## <a name="output-folder"></a> Output folder
 
 ```xml
     <!-- Output folder path -->
