@@ -6,7 +6,7 @@
     - [Docker Linux][dockerinstall]
     - [OS X local install][osxinstall]
     - [Artemis HPC][artemisinstall]
-* Getting start
+* Getting started
     - [XML input][xml]
     - [Pre-processing][preproc]
     - [Post-processing][postproc]
