@@ -1,6 +1,6 @@
 # Running via `mpirun` on Clusters
 
-```RemoteModel``` [class](https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks) enables you to run the code in parallel directly from the container. 
+The ```RemoteModel``` [class](https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks) enables you to run the code in parallel directly from the container. 
 
 To run from a cluster however you will need to install **pyBadlands** source and its dependencies on the cluster, for some information on how to install the code on a Linux machine follow the ```Dockerfile``` instructions provided in this [link](https://github.com/badlands-model/pyBadlands/wiki/Quick-install#running-from-source-code).
 
