@@ -37,7 +37,7 @@
 
   These packages are not included with Anaconda and must be installed separately.
 
-      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly
+      pip install mpi4py zmq git+https://github.com/badlands-model/triangle plotly colorlover
       pip install ez_setup
       pip install gflex
 
