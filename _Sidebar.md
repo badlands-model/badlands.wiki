@@ -7,7 +7,8 @@
     - [OS X local install][osxinstall]
     - [Artemis HPC][artemisinstall]
 * Getting started
-    - [XML input][xml]
+    - [XML input v1.][xml1]
+    - [XML input v2.][xml2]
     - [Pre-processing][preproc]
     - [Post-processing][postproc]
 * Examples
@@ -28,7 +29,8 @@
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
-[xml]: https://github.com/badlands-model/pyBadlands/wiki/XML-input
+[xml1]: https://github.com/badlands-model/pyBadlands/wiki/XML-input
+[xml2]: https://github.com/badlands-model/pyBadlands/wiki/XML-input
 [preproc]: https://github.com/badlands-model/pyBadlands/wiki/PreProcessing
 [postproc]: https://github.com/badlands-model/pyBadlands/wiki/PostProcessing
 [mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
