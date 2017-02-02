@@ -7,8 +7,8 @@
     - [OS X local install][osxinstall]
     - [Artemis HPC][artemisinstall]
 * Getting started
-    - [XML input v1.][xml1]
-    - [XML input v2.][xml2]
+    - [XML input v1][xml1]
+    - [XML input v2][xml2]
     - [Pre-processing][preproc]
     - [Post-processing][postproc]
 * Examples
