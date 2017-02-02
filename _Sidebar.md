@@ -29,8 +29,8 @@
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
 [osxinstall]: https://github.com/badlands-model/pyBadlands/wiki/Running-pyBadlands-on-OS-X-El-Capitan
-[xml1]: https://github.com/badlands-model/pyBadlands/wiki/XML-input
-[xml2]: https://github.com/badlands-model/pyBadlands/wiki/XML-input
+[xml1]: https://github.com/badlands-model/pyBadlands/wiki/XML-input-for-Badlands-version-1
+[xml2]: https://github.com/badlands-model/pyBadlands/wiki/XML-input-for-Badlands-version-2
 [preproc]: https://github.com/badlands-model/pyBadlands/wiki/PreProcessing
 [postproc]: https://github.com/badlands-model/pyBadlands/wiki/PostProcessing
 [mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
