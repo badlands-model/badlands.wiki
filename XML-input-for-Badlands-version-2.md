@@ -14,7 +14,7 @@ To run **pyBadlands** from an ipython notebook you will use the ```Model``` Pyth
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/runmodel.png" alt="running pyBadlands" title="running pyBadlands from an ipython notebook."</img>
 </div>
 
-# Complete pyBadlands XML input file for version 2
+# XML input file for version 2
 
 In **pyBadlands**, a XML input file is used to set the parameters and conditions which apply to a given simulation. Here we present the complete list of parameters that can be used in the current version of the code.
 
