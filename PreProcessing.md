@@ -4,7 +4,7 @@ The [**companion**](https://github.com/badlands-model/pyBadlands-Companion/blob/
 
 Each of these notebooks is associated with an *Python classes* which could be quickly modified to design your own model. It could be use to understand how to develop simple *Python functions* to fit your own needs. The **Companion** classes source repository is available via [github](https://github.com/badlands-model/pyBadlands-Companion).
 
-The easiest way to install and run the **Companion** is by installing the [Docker container](https://hub.docker.com/r/badlandsmodel/pybadlands-demo/). Some notes on installing the container on your operating system can be found [here](https://github.com/badlands-model/pyBadlands/wiki/Quick-install).  
+The easiest way to install and run the **Companion** is by installing the [Docker container](https://hub.docker.com/r/badlandsmodel/pybadlands-demo-dev/). Some notes on installing the container on your operating system can be found [here](https://github.com/badlands-model/pyBadlands/wiki/Quick-install).  
 
 ## Structure
 
