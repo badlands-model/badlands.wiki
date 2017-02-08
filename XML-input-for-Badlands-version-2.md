@@ -56,6 +56,8 @@ REQUIRED
              surface at the start of the simulation. The default value is 0
              to turn the option off, put it to 1 to enable it. -->
         <nopit>0</nopit>
+        <!-- Underworld flag.  -->
+        <udw>1</udw>
     </grid>
 ```
 
