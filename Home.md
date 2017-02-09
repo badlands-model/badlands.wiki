@@ -26,7 +26,7 @@ List of hands-on examples showing the main capabilities of **pyBadlands**.
 
 A **PDF** containing some notes on how to use **pyBadlands** via Docker, setup initial models and run examples is available through the following:
 
-- [overview 2017](http://prezi.com/xfdep0jtcdwp/?utm_campaign=share&utm_medium=copy&rc=ex0share) from the Basin Genesis Hub Meeting.
+- [overview 2017](https://prezi.com/5y1usorz8e8k/badlands-overview/?utm_campaign=share&utm_medium=copy) from the Basin Genesis Hub Meeting.
 
 - [presentation](https://cloudstor.aarnet.edu.au/plus/index.php/s/q9JBXdm4QWFWFbB) of pyBadlands which we usually use during our workshop. 
 
