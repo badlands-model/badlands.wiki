@@ -256,7 +256,7 @@ OPTIONAL
         <!-- Maximum lake water filling thickness. This parameter is used
              to defined maximum water level in depression area.
              Default value is set to 200 m. -->
-        <fillmax>1.</fillmax>
+        <fillmax>200.</fillmax>
         <!-- Critical slope used to force aerial deposition for alluvial plain,
              in [m/m] (optional). -->
         <slp_cr>0.001</slp_cr>
