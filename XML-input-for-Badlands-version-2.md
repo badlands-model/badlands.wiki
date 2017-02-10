@@ -52,7 +52,7 @@ REQUIRED
              value will multiply the digital elevation model resolution
              accordingly.  -->
         <resfactor>2</resfactor>
-        <!-- Boundary type: flat, slope or wall -->
+        <!-- Boundary type: flat, slope, fix or wall -->
         <boundary>slope</boundary>
         <!-- Optional parameter (integer) used to force depression-less
              surface at the start of the simulation. The default value is 0
