@@ -277,13 +277,13 @@ OPTIONAL
               frequency, channel hydraulics. In case where the erodibility 
               structure is turned on, this coefficient is applied to the reworked
               sediments. -->
-        <erodibility>1.e-6</erodibility>
-        <!-- Maximal marine sedimentation depositional slope used to transport
-             sediment in the marine realm. Default value is 1 in [m/m] (optional) -->
-        <marslp>0.05</marslp>
-        <!-- Marine sedimentation gaussian filtering parameter. Default value is
-             set to 0. (optional) -->
-        <sigma>2.</sigma>
+        <erodibility>1.e-6</erodibility>>
+        <!-- Number of steps used to distribute marine deposit.
+             Default value is 5 (integer). -->
+        <diffnb>10</diffnb>
+        <!-- Proportion of marine sediment deposited on downstream nodes. It needs
+             to be set between ]0,1[. Default value is 0.9 (optional). -->
+        <diffprop>0.05</diffprop>
     </sp_law>
 ```
 
@@ -346,6 +346,9 @@ OPTIONAL
         <caerial>0.001</caerial>
         <!-- Marine diffusion coefficient [m2/a] -->
         <cmarine>0.005</cmarine>
+        <!-- River transported sediment diffusion
+             coefficient in marine realm [m2/a] (optional) -->
+        <criver>10.</criver>
     </creep>
 ```
 
