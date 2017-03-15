@@ -8,7 +8,7 @@ We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right no
 - [flexure example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Flexure)
 - [HRtest example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-HRtest)
 - [Mountain example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Mountain)
-- [Strikeslip example]https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Strikeslip)
+- [Strikeslip example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Strikeslip)
 
 ## Identified bottlenecks
 
