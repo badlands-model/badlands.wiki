@@ -1,5 +1,15 @@
 We'd like pyBadlands to scale to very large machines (hundred of CPUs). Right now, it performs best with around 3-4 CPUs, and then performance *decreases* as you add more CPUs.
 
+## Benchmarking experiments:
+
+- [crater example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Crater)
+- [delta example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Delta)
+- [etopo example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Etopo)
+- [flexure example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Flexure)
+- [HRtest example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-HRtest)
+- [Mountain example](https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Mountain)
+- [Strikeslip example]https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Strikeslip)
+
 ## Identified bottlenecks
 
 * 160504: crater bottlenecking on gaussian filter, which doesn't seem to be parallelised
