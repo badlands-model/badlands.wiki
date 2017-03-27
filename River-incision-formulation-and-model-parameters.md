@@ -200,7 +200,7 @@ the _f(Qs)_ term represents a variety of plausible models for the dependence of 
 Below we present the different options defined in **pyBadlands** to model _f(Qs)_.
 
 <div align="center">
-    <img width=650 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
+    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
 </div>
 
 ## Linear sediment flux dependency (option 1)
