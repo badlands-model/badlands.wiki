@@ -248,7 +248,7 @@ __References:__
 ```
 
 <div align="center">
-    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+    <img width=750 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
 </div>
 
 # <a name="sedflux"></a> Sediment flux – dependent bedrock incision models
