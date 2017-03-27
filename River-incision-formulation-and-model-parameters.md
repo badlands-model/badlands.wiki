@@ -92,7 +92,7 @@ In **pyBadlands**, the default fluvial bedrock incision model is based on the **
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SP}&space;(PA)^m&space;S^n" title="E = K A^m S^n" />
 </div>
 
-where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{SP}" /> is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{SP}" /> is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, _P_ is the average precipitation rate and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
 
 <div align="center">
     <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/spl.png" alt="Illustration of the effect of stream power law" title="Illustration of the effect of stream power law."</img>
@@ -125,10 +125,10 @@ where `<erodibility>` refers to <img src="https://latex.codecogs.com/gif.latex?\
 In **pyBadlands** it is possible to incorporate local precipitation-dependent effects on bedrock erodibility into the river incision model. The approach proposed by **Murphy et al. (2016)** improves predictions of incision rate.  The previous equation can be modified to explicitly incorporate the effect of local mean annual precipitation rate, P, on erodibility:
 
 <div align="center">
-<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_i&space;P^d&space;A^m&space;S^n" title="precipitation" />
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_i&space;P^d&space;(PA)^m&space;S^n" title="precipitation" />
 </div>
 
-where _Ki_ is the precipitation-independent component of erodibility, _P_ the precipitation rate (m/yr) and _d_ the precipitation exponent. This is defined in the XML input file using the following declaration:
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{i}" /> is the precipitation-independent component of erodibility, _P_ the precipitation rate (m/yr) and _d_ the precipitation exponent. This is defined in the XML input file using the following declaration:
 
 ```xml
     <sp_law>
@@ -167,7 +167,7 @@ where _Ki_ is the precipitation-independent component of erodibility, _P_ the pr
         <mp>0.42</mp>
     </sedfluxfunction>
 ```
-where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient _Ki_.
+where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{i}" />.
 
 __References:__
 + Murphy, B. P.,  J. P. Johnson, N. M. Gasparini, and L. S. Sklar (2016), Chemical weathering as a mechanism for the climatic control of bedrock river incision, Nature, 532, pp. 223-227.
@@ -208,6 +208,10 @@ __References:__
         ...
     </sp_law>  
 ```
+
+<div align="center">
+    <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+</div>
 
 ## <a name="marine"></a> Marine deposition
 
