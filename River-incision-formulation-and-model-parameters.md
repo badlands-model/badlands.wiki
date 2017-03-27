@@ -89,10 +89,10 @@ In this page we explain how to setup these variables to simulate different erosi
 In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _A_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
 
 <div align="center">
-<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SP}&space;A^m&space;S^n" title="E = K A^m S^n" />
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SP}&space;(PA)^m&space;S^n" title="E = K A^m S^n" />
 </div>
 
-where _Ksp_ is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{SP}" /> is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
 
 <div align="center">
     <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/spl.png" alt="Illustration of the effect of stream power law" title="Illustration of the effect of stream power law."</img>
@@ -122,7 +122,7 @@ where `<erodibility>` refers to <img src="https://latex.codecogs.com/gif.latex?\
 
 ## <a name="precipit"></a>  Precipitation dependent erodibility
 
-In **pyBadlands** it is possible to incorporate local precipitation-dependent effects on bedrock erodibility into the river incision model. The approach proposed by Murphy et al. (2016) greatly improves predictions of incision rate.  The previous equation can be modified to explicitly incorporate the effect of local mean annual precipitation rate, P, on erodibility:
+In **pyBadlands** it is possible to incorporate local precipitation-dependent effects on bedrock erodibility into the river incision model. The approach proposed by **Murphy et al. (2016)** improves predictions of incision rate.  The previous equation can be modified to explicitly incorporate the effect of local mean annual precipitation rate, P, on erodibility:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_i&space;P^d&space;A^m&space;S^n" title="precipitation" />
