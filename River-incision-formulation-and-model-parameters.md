@@ -16,10 +16,10 @@
 In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _A_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
 
 <div align="center">
-<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;A^m&space;S^n" title="E = K A^m S^n" />
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SP}&space;A^m&space;S^n" title="E = K A^m S^n" />
 </div>
 
-where _K_ is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
+where _Ksp_ is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
 
 These parameters are defined in the **Stream power law parameters** element (_e.g._ `<sp_law>`) in the XML input file: 
 ```xml
@@ -41,7 +41,7 @@ These parameters are defined in the **Stream power law parameters** element (_e.
         ...
     </sp_law>
 ```
-where `<erodibility>` refers to _K_ in the above equation.
+where `<erodibility>` refers to _Ksp_ in the above equation.
 
 ## <a name="precipit"></a>  Precipitation dependent erodibility
 
