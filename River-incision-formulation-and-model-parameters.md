@@ -130,7 +130,7 @@ In **pyBadlands** it is possible to incorporate local precipitation-dependent ef
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_i&space;P^d&space;(PA)^m&space;S^n" title="precipitation" />
 </div>
 
-where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{i}" /> is the precipitation-independent component of erodibility, _P_ the precipitation rate (m/yr) and _d_ the precipitation exponent. This is defined in the XML input file using the following declaration:
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{i}" title="K_{i}" /> is the precipitation-independent component of erodibility, _P_ the precipitation rate (m/yr) and _d_ the precipitation exponent. This is defined in the XML input file using the following declaration:
 
 ```xml
     <sp_law>
@@ -169,7 +169,7 @@ where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title
         <mp>0.42</mp>
     </sedfluxfunction>
 ```
-where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{i}" />.
+where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{i}" title="K_{i}" />.
 
 __References:__
 + Murphy, B. P.,  J. P. Johnson, N. M. Gasparini, and L. S. Sklar (2016), Chemical weathering as a mechanism for the climatic control of bedrock river incision, Nature, 532, pp. 223-227.
@@ -274,15 +274,15 @@ Example of parameters values for river incision model:
 
 ## <a name="transportlimited"></a> Transport-limited & stream power incision laws
 
-**pyBadlands** uses a simplified rule for transport-limited incision where the volumetric sediment transport capacity, rather than erosion rate, is a power law function of unit stream power (or shear stress). This model follows the general form of many other sediment transport equations where the volumetric sediment transport capacity, _Qt_, is a power law function of the upstream discharge and the sine of the bed angle (slope): 
+**pyBadlands** uses a simplified rule for transport-limited incision where the volumetric sediment transport capacity, rather than erosion rate, is a power law function of unit stream power (or shear stress). This model follows the general form of many other sediment transport equations where the volumetric sediment transport capacity, <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{t}" title="Q_{t}" />, is a power law function of the upstream discharge and the sine of the bed angle (slope): 
 
 <div align="center">
-<img src="https://latex.codecogs.com/gif.latex?Q_t&space;=&space;K_t&space;A^{m_t}&space;S^{n_t}" title="qt" />
+<img src="https://latex.codecogs.com/gif.latex?Q_t&space;=&space;K_t&space;(PA)^{m_t}&space;S^{n_t}" title="qt" />
 </div>
 
-where _Kt_ is a dimensional coefficient describing the transportability of the channel sediment and _mt_ and _nt_ are dimensionless positive constants. In this equation, the threshold of motion (the critical shear stress) is assumed to be negligible [Crosby et al. 2007 and references therein]. 
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{t}" title="K_{t}" /> is a dimensional coefficient describing the transportability of the channel sediment and where <img src="https://latex.codecogs.com/gif.latex?\inline&space;m_{t}" title="mt" /> and <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{t}" title="nt" /> are dimensionless positive constants. In this equation, the threshold of motion (the critical shear stress) is assumed to be negligible [Crosby et al. 2007 and references therein]. 
 
-The parameters used to compute the sediment transport capacity _Qt_ are defined in the **Flux-dependent function** element (_e.g._ `<sedfluxfunction>`) in the XML input file: 
+The parameters used to compute the sediment transport capacity <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{t}" title="Q_{t}" /> are defined in the **Flux-dependent function** element (_e.g._ `<sedfluxfunction>`) in the XML input file: 
 ```xml
     <sedfluxfunction>
         ...
@@ -301,7 +301,7 @@ An additional term is now introduced in the stream power model:
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;f(Q_s)&space;A^m&space;S^n" title="f(qs)" />
 </div>
 
-the _f(Qs)_ term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function _f(Qs)_ is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (Qt) exceeds sediment flux (Qs). Where sediment flux equals or exceeds transport capacity (Qs/Qc>=1) the system is by definition transport-limited (and further is depositional if Qs/Qc>1).
+the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function _f(Qs)_ is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (Qt) exceeds sediment flux (Qs). Where sediment flux equals or exceeds transport capacity (Qs/Qc>=1) the system is by definition transport-limited (and further is depositional if Qs/Qc>1).
 
 Below we present the different options defined in **pyBadlands** to model _f(Qs)_.
 
