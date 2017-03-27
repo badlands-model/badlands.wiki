@@ -1,4 +1,4 @@
-In pyBadlands river incision and deposition is parametrised using the following variables in the XML input file:
+In **pyBadlands** river incision and deposition is parametrised using the following variables in the XML input file:
 
 ```
     <!-- Stream power law parameters:
