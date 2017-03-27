@@ -197,11 +197,13 @@ In order to simulate alluvial plain deposition using the stream power model, we 
 
 ## <a name="lake"></a> Lake/depression deposition
 
-Most landscape evolution models use a pit-filling algorithm to prevent the existence of depressions in the landscape. As we are interested in deposition and basins evolution, **pyBadlands** adopts another strategy in which we assume that most pits are filled with water. The user can choose the maximum lake level using the `<fillmax>` parameter. For each depression the maximum volume of deposition is computed and a connectivity map linking the depressions together is built by calculation the spilling points of each depressions.
+Most landscape evolution models use a pit-filling algorithm to prevent the existence of depressions in the landscape. As we are interested in deposition and basins evolution, **pyBadlands** adopts another strategy in which we assume that most pits are filled with water. 
 
 <div align="center">
     <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/overspilling.png" alt="Lake/depression over spilling" title="Lake/depression over spilling."</img>
 </div>
+
+The user can choose the maximum lake level using the `<fillmax>` parameter. For each depression the maximum volume of deposition is computed and a connectivity map linking the depressions together is built by calculation the spilling points of each depressions.
 
 ```xml
     <!-- Stream power law parameters:
@@ -226,6 +228,8 @@ In case of over spilling the excess sediment is transferred to the next pit as s
 </div>
 
 ## <a name="marine"></a> Marine deposition
+
+When sediments enter the marine environment, the sediment routing (single flow direction _SFD_) used for landscape evolution is stopped and a multiple flow direction method is adopted. The sediments are deposited recursively on each downstream nodes proportionally to the local slope. This process is controlled by two parameters `<diffnb>` and `<diffprop>`.
 
 ```xml
     <!-- Stream power law parameters:
@@ -255,8 +259,10 @@ In case of over spilling the excess sediment is transferred to the next pit as s
     </creep>
 ```
 
+Comparison of marine deposited geometries for different proportions of sediment deposited on downstream nodes:
+
 <div align="center">
-    <img width=750 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop1.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+    <img width=750 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop1.png" alt="Marine sediment deposition" title="Marine sediment deposition."</img>
 </div>
 
 # <a name="sedflux"></a> Sediment flux – dependent bedrock incision models
