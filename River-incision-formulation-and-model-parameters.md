@@ -93,6 +93,12 @@ __References:__
 
 + Crosby, B. T., K. X. Whipple, N. M. Gasparini, and C. W. Wobus (2007), Formation of fluvial hanging valleys: Theory and simulation, J. Geophys. Res., 112, F03S10, doi:10.1029/2006JF000566.
 
+Example of parameters values for river incision model:
+
+<div align="center">
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/valuesfqs.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
+</div>
+
 ## Transport-limited & stream power incision laws
 
 **pyBadlands** uses a simplified rule for transport-limited incision where the volumetric sediment transport capacity, rather than erosion rate, is a power law function of unit stream power (or shear stress). This model follows the general form of many other sediment transport equations where the volumetric sediment transport capacity, _Qt_, is a power law function of the upstream discharge and the sine of the bed angle (slope): 
@@ -127,7 +133,7 @@ the _f(Qs)_ term represents a variety of plausible models for the dependence of 
 Below we present the different options defined in **pyBadlands** to model _f(Qs)_.
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
+    <img width=650 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
 </div>
 
 ## Linear sediment flux dependency (option 1)
