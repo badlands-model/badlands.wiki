@@ -101,7 +101,7 @@ __References:__
     </sp_law>
 ```
 
-## Lake deposition
+## Lake/depression deposition
 
 ```xml
     <!-- Stream power law parameters:
