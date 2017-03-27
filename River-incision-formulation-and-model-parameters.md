@@ -82,6 +82,73 @@ where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (201
 __References:__
 + Murphy, B. P.,  J. P. Johnson, N. M. Gasparini, and L. S. Sklar (2016), Chemical weathering as a mechanism for the climatic control of bedrock river incision, Nature, 532, pp. 223-227.
 
+## Alluvial plain deposition
+
+```xml
+    <!-- Stream power law parameters:
+         The stream power law is a simplified form of the usual expression of
+         sediment transport by water flow, in which the transport rate is assumed
+         to be equal to the local carrying capacity, which is itself a function of
+         boundary shear stress. -->
+    <sp_law>
+        <!-- Critical slope used to force aerial deposition for alluvial plain,
+             in [m/m] (optional). -->
+        <slp_cr>0.001</slp_cr>
+        <!-- Maximum percentage of deposition at any given time interval from rivers
+             sedimentary load in alluvial plain. Value ranges between [0,1] (optional). -->
+        <perc_dep>0.5</perc_dep>
+        ...
+    </sp_law>
+```
+
+## Lake deposition
+
+```xml
+    <!-- Stream power law parameters:
+         The stream power law is a simplified form of the usual expression of
+         sediment transport by water flow, in which the transport rate is assumed
+         to be equal to the local carrying capacity, which is itself a function of
+         boundary shear stress. -->
+    <sp_law>
+        ...
+       <!-- Maximum lake water filling thickness. This parameter is used
+             to defined maximum water level in depression area.
+             Default value is set to 200 m. -->
+        <fillmax>50.</fillmax>
+        ...
+    </sp_law>  
+```
+
+## Marine deposition
+
+```xml
+    <!-- Stream power law parameters:
+         The stream power law is a simplified form of the usual expression of
+         sediment transport by water flow, in which the transport rate is assumed
+         to be equal to the local carrying capacity, which is itself a function of
+         boundary shear stress. -->
+    <sp_law>
+        ...
+        <!-- Number of steps used to distribute marine deposit.
+             Default value is 5 (integer). (optional)-->
+        <diffnb>5</diffnb>
+        <!-- Proportion of marine sediment deposited on downstream nodes. It needs
+             to be set between ]0,1[. Default value is 0.9 (optional). -->
+        <diffprop>0.2</diffprop>
+        ...
+    </sp_law>  
+
+    <!-- Hillslope diffusion parameters:
+         Parameterisation of the sediment transport includes the simple creep transport
+         law which states that transport rate depends linearly on topographic gradient. -->
+    <creep>
+        ...
+        <!-- River transported sediment diffusion
+             coefficient in marine realm [m2/a] -->
+        <criver>10.</criver>
+    </creep>
+```
+
 # Sediment flux – dependent bedrock incision models
 
 The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
