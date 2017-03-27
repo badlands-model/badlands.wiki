@@ -197,6 +197,8 @@ In order to simulate alluvial plain deposition using the stream power model, we 
 
 ## <a name="lake"></a> Lake/depression deposition
 
+Most landscape evolution models use a pit-filling algorithm to prevent the existence of depressions in the landscape. As we are interested in deposition and basins evolution, **pyBadlands** adopts another strategy in which we assume that most pits are filled with water. The user can choose the maximum lake level using the `<fillmax>` parameter. For each depression the maximum volume of deposition is computed and a connectivity map linking the depressions together is built by calculation the spilling points of each depressions.
+
 <div align="center">
     <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/overspilling.png" alt="Lake/depression over spilling" title="Lake/depression over spilling."</img>
 </div>
@@ -216,6 +218,8 @@ In order to simulate alluvial plain deposition using the stream power model, we 
         ...
     </sp_law>  
 ```
+
+In case of over spilling the excess sediment is transferred to the next pit as shown in the figure below: 
 
 <div align="center">
     <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
