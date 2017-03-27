@@ -174,6 +174,8 @@ __References:__
 
 ## <a name="plain"></a> Alluvial plain deposition
 
+In order to simulate alluvial plain deposition using the stream power model, we need to force deposition when a critical slope `<slp_cr>` is reached. The amount of sediment transported by the flow able to be deposited on a particular point needs to be lower than the upstream point elevation in order to prevent slope reversal. In **pyBadlands** it is possible to control the amount of depositional thickness using the `<perc_dep>` parameter.
+
 ```xml
     <!-- Stream power law parameters:
          The stream power law is a simplified form of the usual expression of
