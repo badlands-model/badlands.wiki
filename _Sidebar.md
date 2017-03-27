@@ -11,6 +11,7 @@
     - [XML input v2][xml2]
     - [Pre-processing][preproc]
     - [Post-processing][postproc]
+    - [Erosion/Deposition][erosion]
 * Examples
     - [Mountain][mountain]
     - [Delta][delta]
@@ -33,6 +34,7 @@
 [xml2]: https://github.com/badlands-model/pyBadlands/wiki/XML-input-for-Badlands-version-2
 [preproc]: https://github.com/badlands-model/pyBadlands/wiki/PreProcessing
 [postproc]: https://github.com/badlands-model/pyBadlands/wiki/PostProcessing
+[erosion]: https://github.com/badlands-model/pyBadlands/wiki/River-incision-formulation-and-model-parameters
 [mountain]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/mountain/mountain.ipynb
 [delta]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/delta/delta.ipynb
 [etopo]: http://nbviewer.jupyter.org/github/badlands-model/pyBadlands/blob/master/Examples/etopo/etopo.ipynb
