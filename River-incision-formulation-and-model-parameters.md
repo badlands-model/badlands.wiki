@@ -163,7 +163,7 @@ __References:__
 Example of parameters values for river incision model:
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/valuesfqs1.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/valuesfqs0.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
 </div>
 
 ## Transport-limited & stream power incision laws
