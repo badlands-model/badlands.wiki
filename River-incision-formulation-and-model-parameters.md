@@ -1,3 +1,76 @@
+In pyBadlands river incision and deposition is parametrised using the following variables in the XML input file:
+
+```
+    <!-- Stream power law parameters:
+         The stream power law is a simplified form of the usual expression of
+         sediment transport by water flow, in which the transport rate is assumed
+         to be equal to the local carrying capacity, which is itself a function of
+         boundary shear stress. -->
+    <sp_law>
+        <!-- Make the distinction between purely erosive models (0) and erosion /
+            deposition ones (1). Default value is 1. -->
+        <dep>1</dep>
+        <!-- Critical slope used to force aerial deposition for alluvial plain,
+             in [m/m] (optional). -->
+        <slp_cr>0.001</slp_cr>
+        <!-- Maximum percentage of deposition at any given time interval from rivers
+             sedimentary load in alluvial plain. Value ranges between [0,1] (optional). -->
+        <perc_dep>0.5</perc_dep>
+        <!-- Maximum lake water filling thickness. This parameter is used
+             to defined maximum water level in depression area.
+             Default value is set to 200 m. -->
+        <fillmax>50.</fillmax>
+        <!-- Values of m and n indicate how the incision rate scales
+             with bed shear stress for constant value of sediment flux
+             and sediment transport capacity.
+             Generally, m and n are both positive, and their ratio
+             (m/n) is considered to be close to 0.5 -->
+        <m>0.5</m>
+        <n>1.0</n>
+        <!-- The erodibility coefficient is scale-dependent and its value depends
+             on lithology and mean precipitation rate, channel width, flood
+             frequency, channel hydraulics. In case where the erodibility
+             structure is turned on, this coefficient is applied to the reworked
+             sediments. -->
+        <erodibility>1.e-6</erodibility>
+        <!-- Number of steps used to distribute marine deposit.
+             Default value is 5 (integer). (optional)-->
+        <diffnb>5</diffnb>
+        <!-- Proportion of marine sediment deposited on downstream nodes. It needs
+             to be set between ]0,1[. Default value is 0.9 (optional). -->
+        <diffprop>0.2</diffprop>
+    </sp_law>
+
+    <!-- Flux-dependent function structure  (optional)
+         It is possible to modify the general detachment limited law to simulate channel
+         evolution governed by sediment flux–dependent bedrock incision rules.
+    -->
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>0</modeltype>
+        <!-- Volumetric sediment transport capacity formulation is built with a stream power law
+             and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
+        <mt>1.5</mt>
+        <nt>1.</nt>
+        <!-- Transportability of channel sediment (erodibility coefficient) -->
+        <kt>2.e-6</kt>
+        <!-- Power law relation between channel width and discharge -->
+        <kw>1</kw>
+        <b>0.5</b>
+        <!-- Erodibility dependence to the precipitation is defined with an exponent.
+           Default value is set to 0. See Murphy et al. (2016), Nature, 532. -->
+        <mp>0.</mp>
+    </sedfluxfunction>
+```
+
+In this page we explain how to setup these variables to simulate different erosional and depositional behaviours with the model.
+
 - [Stream power model](#spm)
    - [Precipitation dependent erodibility](#precipit)
    - [Alluvial plain depositionStratal structure](#plain)
