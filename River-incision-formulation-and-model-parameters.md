@@ -451,8 +451,11 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{GA}&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="ESA" />
 </div>
-
-with the channel width expressed as a power law relation between width and discharge,
+with 
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Q_t&space;=&space;K_{t}&space;A^{m_t}&space;S^{n_t}" title="trans" />
+</div>
+and with the channel width expressed as a power law relation between width and discharge,
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?W&space;=&space;k_{w}&space;A^{b}" title="width" />
 </div>
