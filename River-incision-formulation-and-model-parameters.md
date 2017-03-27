@@ -1,4 +1,17 @@
-# Stream power model
+- [Stream power model](#spm)
+- [Precipitation dependent erodibility](#precipit)
+- [Alluvial plain depositionStratal structure](#plain)
+- [Lake/depression deposition](#lake)
+- [Marine deposition](#marine)
+- [Sediment flux – dependent bedrock incision models](#sedflux)
+- [Transport-limited & stream power incision laws](#Transportlimited)
+- [Linear sediment flux dependency (option 1)](#opt1)
+- [Parabolic sediment flux dependency (option 2)](#opt2)
+- [Saltation-Abrasion / Abrasion Incision rules (option 3)](#opt3)
+- [Saltation-Abrasion](#opt3a)
+- [Abrasion-Incision](#opt3b)
+
+# <a name="spm"></a> Stream power model
 
 In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _A_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
 
@@ -30,7 +43,7 @@ These parameters are defined in the **Stream power law parameters** element (_e.
 ```
 where `<erodibility>` refers to _K_ in the above equation.
 
-## Precipitation dependent erodibility
+## <a name="precipit"></a>  Precipitation dependent erodibility
 
 In **pyBadlands** it is possible to incorporate local precipitation-dependent effects on bedrock erodibility into the river incision model. The approach proposed by Murphy et al. (2016) greatly improves predictions of incision rate.  The previous equation can be modified to explicitly incorporate the effect of local mean annual precipitation rate, P, on erodibility:
 
@@ -82,7 +95,7 @@ where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (201
 __References:__
 + Murphy, B. P.,  J. P. Johnson, N. M. Gasparini, and L. S. Sklar (2016), Chemical weathering as a mechanism for the climatic control of bedrock river incision, Nature, 532, pp. 223-227.
 
-## Alluvial plain deposition
+## <a name="plain"></a> Alluvial plain deposition
 
 ```xml
     <!-- Stream power law parameters:
@@ -101,7 +114,7 @@ __References:__
     </sp_law>
 ```
 
-## Lake/depression deposition
+## <a name="lake"></a> Lake/depression deposition
 
 ```xml
     <!-- Stream power law parameters:
@@ -119,7 +132,7 @@ __References:__
     </sp_law>  
 ```
 
-## Marine deposition
+## <a name="marine"></a> Marine deposition
 
 ```xml
     <!-- Stream power law parameters:
@@ -149,7 +162,7 @@ __References:__
     </creep>
 ```
 
-# Sediment flux – dependent bedrock incision models
+# <a name="sedflux"></a> Sediment flux – dependent bedrock incision models
 
 The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
  
@@ -166,7 +179,7 @@ Example of parameters values for river incision model:
     <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/valuesfqs0.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
 </div>
 
-## Transport-limited & stream power incision laws
+## <a name="transportlimited"></a> Transport-limited & stream power incision laws
 
 **pyBadlands** uses a simplified rule for transport-limited incision where the volumetric sediment transport capacity, rather than erosion rate, is a power law function of unit stream power (or shear stress). This model follows the general form of many other sediment transport equations where the volumetric sediment transport capacity, _Qt_, is a power law function of the upstream discharge and the sine of the bed angle (slope): 
 
@@ -203,7 +216,7 @@ Below we present the different options defined in **pyBadlands** to model _f(Qs)
     <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
 </div>
 
-## Linear sediment flux dependency (option 1)
+## <a name="opt1"></a> Linear sediment flux dependency (option 1)
 ```xml
     <sedfluxfunction>
         <!-- Incision model type is defined with an integer between 0 and 3:
@@ -224,8 +237,7 @@ The linear decline model holds that the primary influence of sediment flux is to
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;\frac{Q_s}{Q_t}" title="linear" />
 </div>
 
-
-## Parabolic sediment flux dependency (option 2)
+## <a name="opt2"></a> Parabolic sediment flux dependency (option 2)
 ```xml
     <sedfluxfunction>
         <!-- Incision model type is defined with an integer between 0 and 3:
@@ -246,7 +258,7 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
 </div>
 
-## Saltation-Abrasion / Abrasion Incision rules (option 3)
+## <a name="opt3"></a> Saltation-Abrasion / Abrasion Incision rules (option 3)
 ```xml
     <sedfluxfunction>
         <!-- Incision model type is defined with an integer between 0 and 3:
@@ -261,7 +273,7 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
     </sedfluxfunction>
 ```
 
-### Saltation-Abrasion
+### <a name="opt3a"></a> Saltation-Abrasion
 
 The incision rule developed by Sklar and Dietrich [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following Whipple and Tucker, 2002, two terms are defined in the function _f(Qs)_:
 
@@ -327,7 +339,7 @@ the `<sedfluxfunction>` as well as _kw_ & _b_.
     </sedfluxfunction>
 ```
 
-### Abrasion-Incision
+### <a name="opt3b"></a>Abrasion-Incision
 
 Parker [2004] presents an incision model in which two processes dominate erosion of the channel bed: plucking of bedrock blocks and abrasion by saltating bed load. The only functional difference between this model and the saltation-abrasion model is that the exponents on both the discharge and the slope are equal to zero:
 
