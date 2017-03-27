@@ -313,7 +313,7 @@ An additional term is now introduced in the stream power model:
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;f(Q_s)&space;A^m&space;S^n" title="f(qs)" />
 </div>
 
-the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{t}" title="Q_{t}" />) exceeds sediment flux (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{s}" title="Q_{s}" />). Where sediment flux equals or exceeds transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;\ge&space;1" title="Q_s/Q_t \ge 1" />) the system is by definition transport-limited (and further is depositional if <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;\gt&space;1" title="Q_s/Q_t \gt 1" />).
+the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{t}" title="Q_{t}" />) exceeds sediment flux (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{s}" title="Q_{s}" />). Where sediment flux equals or exceeds transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;\ge&space;1" title="Q_s/Q_t \ge 1" />) the system is by definition transport-limited (and further is depositional if <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;>&space;1" title="Q_s/Q_t > 1" />).
 
 Below we present the different options defined in **pyBadlands** to model <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />.
 
@@ -357,7 +357,7 @@ The linear decline model holds that the primary influence of sediment flux is to
     </sedfluxfunction>
 ```
 
-Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following Sklar and Dietrich [1998], we adopt a parabolic form that reaches a maximum at Qs/Qc = 1/2:
+Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following Sklar and Dietrich [1998], we adopt a parabolic form that reaches a maximum at <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;=&space;1/2" title="Q_s/Q_t = 1/2" />:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
@@ -380,13 +380,13 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
 
 ### <a name="opt3a"></a> Saltation-Abrasion
 
-The incision rule developed by Sklar and Dietrich [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following Whipple and Tucker, 2002, two terms are defined in the function _f(Qs)_:
+The incision rule developed by Sklar and Dietrich [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following Whipple and Tucker, 2002, two terms are defined in the function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="saltation-abrasion" />
 </div>
 
-The first term, (Qs/W), quantifies the volume of sediment per unit width available as tools. The second term, (1-(Qs/Qt)), describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
+The first term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(Q_{s}/W)" title="(Q_{s}/W)" />, quantifies the volume of sediment per unit width available as tools. The second term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(1-Q_{s}/Q_{t})" title="(1-(Qs/Qt))" />, describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SA}&space;f(Q_s)&space;A^{-0.25}&space;S^{-0.5}" title="ESA" />
