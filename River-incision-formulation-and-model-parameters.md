@@ -1,0 +1,135 @@
+# Stream power model
+
+In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _A_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;A^m&space;S^n" title="E = K A^m S^n" />
+</div>
+
+where _K_ is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
+
+These parameters are defined in the **Stream power law parameters** element (_e.g._ `<sp_law>`) in the XML input file: 
+```xml
+    <sp_law>
+        ...
+        <!-- Values of m and n indicate how the incision rate scales
+             with bed shear stress for constant value of sediment flux
+             and sediment transport capacity.
+             Generally, m and n are both positive, and their ratio
+             (m/n) is considered to be close to 0.5 -->
+        <m>0.5</m>
+        <n>1.0</n>
+        <!-- The erodibility coefficient is scale-dependent and its value depend
+              on lithology and mean precipitation rate, channel width, flood
+              frequency, channel hydraulics. In case where the erodibility 
+              structure is turned on, this coefficient is applied to the reworked
+              sediments. -->
+        <erodibility>1.e-6</erodibility>
+        ...
+    </sp_law>
+```
+where `<erodibility>` refers to _K_ in the above equation.
+
+# Sediment flux – dependent bedrock incision models
+
+The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
+ 
+Following Crosby et al. (2007), additional incision laws are defined in **pyBadlands** and could be used to simulate the interactions between the transport capacity and the efficiency of bedrock detachment and their consequences for landscape (channels) evolution.
+
+__References:__
++ Whipple, K. X., and G. E. Tucker (2002), Implications of sediment-flux-dependent river incision models for landscape evolution, J. Geophys. Res., 107(B2), 2039, doi:10.1029/2000JB000044.
+
++ Crosby, B. T., K. X. Whipple, N. M. Gasparini, and C. W. Wobus (2007), Formation of fluvial hanging valleys: Theory and simulation, J. Geophys. Res., 112, F03S10, doi:10.1029/2006JF000566.
+
+## Transport-limited & stream power incision laws
+
+**pyBadlands** uses a simplified rule for transport-limited incision where the volumetric sediment transport capacity, rather than erosion rate, is a power law function of unit stream power (or shear stress). This model follows the general form of many other sediment transport equations where the volumetric sediment transport capacity, _Qt_, is a power law function of the upstream discharge and the sine of the bed angle (slope): 
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Q_t&space;=&space;K_t&space;A^{m_t}&space;S^{n_t}" title="qt" />
+</div>
+
+where _Kt_ is a dimensional coefficient describing the transportability of the channel sediment and _mt_ and _nt_ are dimensionless positive constants. In this equation, the threshold of motion (the critical shear stress) is assumed to be negligible [Crosby et al. 2007 and references therein]. 
+
+The parameters used to compute the sediment transport capacity _Qt_ are defined in the **Flux-dependent function** element (_e.g._ `<sedfluxfunction>`) in the XML input file: 
+```xml
+    <sedfluxfunction>
+        ...
+        <!-- Volumetric sediment transport capacity formulation is built with a stream power law
+             and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
+        <mt>1.5</mt>
+        <nt>1.</nt>
+        <!-- Transportability of channel sediment (erodibility coefficient) -->
+        <kt>2.e-6</kt>
+        ...
+    </sedfluxfunction >
+```
+
+An additional term is now introduced in the stream power model: 
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;f(Q_s)&space;A^m&space;S^n" title="f(qs)" />
+</div>
+
+the _f(Qs)_ term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function _f(Qs)_ is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (Qt) exceeds sediment flux (Qs). Where sediment flux equals or exceeds transport capacity (Qs/Qc>=1) the system is by definition transport-limited (and further is depositional if Qs/Qc>1).
+
+Below we present the different options defined in **pyBadlands** to model _f(Qs)_.
+
+## Linear sediment flux dependency (option 1)
+```xml
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [tool effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>1</modeltype>
+        ...
+    </sedfluxfunction >
+```
+
+The linear decline model holds that the primary influence of sediment flux is to inhibit erosion. The concept is that incision potential decreases as a larger fraction of stream energy is expended on transport, rather than erosion, processes. Thus detachment potential decreases linearly from a maximum where there is negligible sediment flux to zero where sediment flux equals transport capacity:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;\frac{Q_s}{Q_t}" title="linear" />
+</div>
+
+
+## Parabolic sediment flux dependency (option 2)
+```xml
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>2</modeltype>
+        ...
+    </sedfluxfunction >
+```
+
+Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following Sklar and Dietrich [1998], we adopt a parabolic form that reaches a maximum at Qs/Qc = 1/2:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
+</div>
+
+
+## Saltation-Abrasion incision (option 3)
+```xml
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>3</modeltype>
+        ...
+    </sedfluxfunction >
+```
+
