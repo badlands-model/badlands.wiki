@@ -265,6 +265,8 @@ Comparison of marine deposited geometries for different proportions of sediment 
     <img width=750 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop1.png" alt="Marine sediment deposition" title="Marine sediment deposition."</img>
 </div>
 
+In addition to the MFD algorithm, sediment transported by rivers are redistributed using a diffusion algorithm (linear diffusion) with a diffusion coefficient defined by the `<criver>` parameter. 
+
 # <a name="sedflux"></a> Sediment flux – dependent bedrock incision models
 
 The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
