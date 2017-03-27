@@ -71,6 +71,8 @@ In **pyBadlands** river incision and deposition is parametrised using the follow
 
 In this page we explain how to setup these variables to simulate different erosional and depositional behaviours with the model.
 
+# Content
+
 - [Stream power model](#spm)
    - [Precipitation dependent erodibility](#precipit)
    - [Alluvial plain depositionStratal structure](#plain)
