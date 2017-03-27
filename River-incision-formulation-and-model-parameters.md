@@ -86,7 +86,7 @@ In this page we explain how to setup these variables to simulate different erosi
 
 # <a name="spm"></a> Stream power model
 
-In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _A_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
+In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _PA_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SP}&space;(PA)^m&space;S^n" title="E = K A^m S^n" />
@@ -193,6 +193,10 @@ __References:__
 
 ## <a name="lake"></a> Lake/depression deposition
 
+<div align="center">
+    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/overspilling.png" alt="Lake/depression over spilling" title="Lake/depression over spilling."</img>
+</div>
+
 ```xml
     <!-- Stream power law parameters:
          The stream power law is a simplified form of the usual expression of
@@ -210,7 +214,7 @@ __References:__
 ```
 
 <div align="center">
-    <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
 </div>
 
 ## <a name="marine"></a> Marine deposition
