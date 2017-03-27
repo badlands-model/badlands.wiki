@@ -74,7 +74,7 @@ where _Ki_ is the precipitation-independent component of erodibility, _P_ the pr
         <modeltype>0</modeltype>
         <!-- Erodibility dependence to the precipitation is defined with an exponent.
            Default value is set to 0. See Murphy et al. (2016), Nature, 532. -->
-        <mp>0.</mp>
+        <mp>0.42</mp>
     </sedfluxfunction>
 ```
 where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient _Ki_.
@@ -192,7 +192,7 @@ The incision rule developed by Sklar and Dietrich [1998, 2004] provides a proces
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="saltation-abrasion" />
 </div>
 
-The first term in this second bracket, (Qs/W), quantifies the volume of sediment per unit width available as tools. The second term, (1-(Qs/Qt)), describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
+The first term, (Qs/W), quantifies the volume of sediment per unit width available as tools. The second term, (1-(Qs/Qt)), describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SA}&space;f(Q_s)&space;A^{-0.25}&space;S^{-0.5}" title="ESA" />
