@@ -357,7 +357,7 @@ The linear decline model holds that the primary influence of sediment flux is to
     </sedfluxfunction>
 ```
 
-Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following Sklar and Dietrich [1998], we adopt a parabolic form that reaches a maximum at <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;=&space;1/2" title="Q_s/Q_t = 1/2" />:
+Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following **Sklar & Dietrich** [1998], we adopt a parabolic form that reaches a maximum at <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;=&space;1/2" title="Q_s/Q_t = 1/2" />:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
@@ -380,13 +380,13 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
 
 ### <a name="opt3a"></a> Saltation-Abrasion
 
-The incision rule developed by Sklar and Dietrich [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following Whipple and Tucker, 2002, two terms are defined in the function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />:
+The incision rule developed by **Sklar & Dietrich** [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following **Whipple & Tucker** [2002], two terms are defined in the function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="saltation-abrasion" />
 </div>
 
-The first term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(Q_{s}/W)" title="(Q_{s}/W)" />, quantifies the volume of sediment per unit width available as tools. The second term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(1-Q_{s}/Q_{t})" title="(1-(Qs/Qt))" />, describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
+The first term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(Q_{s}/W)" title="(Q_{s}/W)" />, quantifies the volume of sediment per unit width available as tools. The second term, <img src="https://latex.codecogs.com/gif.latex?\inline&space;(1-Q_{s}/Q_{t})" title="(1-(Qs/Qt))" />, describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following **Crosby et al.** [2007] the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by **Whipple & Tucker** [2002], but instead uses significantly different values for the exponents on discharge and slope:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SA}&space;f(Q_s)&space;A^{-0.25}&space;S^{-0.5}" title="ESA" />
@@ -400,8 +400,8 @@ and the channel width is expressed as a power law relation between width and dis
 <img src="https://latex.codecogs.com/gif.latex?W&space;=&space;k_{w}&space;A^{b}" title="width" />
 </div>
 
-where _Ksa_, _m_ & _n_ are defined in the `<sp_law>` element in the XML input file and _mt_ & _nt_ are defined in 
-the `<sedfluxfunction>` as well as _kw_ & _b_.
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SA}" title="Ksa" />, <img src="https://latex.codecogs.com/gif.latex?\inline&space;m" title="m" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;n" title="n" /> are defined in the `<sp_law>` element in the XML input file and <img src="https://latex.codecogs.com/gif.latex?\inline&space;m_{t}" title="mt" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{t}" title="nt" /> are defined in 
+the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.latex?\inline&space;k_w" title="kw" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;b" title="b" />.
 
 ```xml
     <sp_law>
@@ -446,7 +446,7 @@ the `<sedfluxfunction>` as well as _kw_ & _b_.
 
 ### <a name="opt3b"></a>Abrasion-Incision
 
-Parker [2004] presents an incision model in which two processes dominate erosion of the channel bed: plucking of bedrock blocks and abrasion by saltating bed load. The only functional difference between this model and the saltation-abrasion model is that the exponents on both the discharge and the slope are equal to zero:
+**Parker** [2004] presents an incision model in which two processes dominate erosion of the channel bed: plucking of bedrock blocks and abrasion by saltating bed load. The only functional difference between this model and the saltation-abrasion model is that the exponents on both the discharge and the slope are equal to zero:
 
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{GA}&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="ESA" />
@@ -458,8 +458,8 @@ with the channel width expressed as a power law relation between width and disch
 </div>
 
 
-where _Kga_, _m_ & _n_ are defined in the `<sp_law>` element in the XML input file and _mt_ & _nt_ are defined in 
-the `<sedfluxfunction>` as well as _kw_ & _b_.
+where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{GA}" title="Kga" />, <img src="https://latex.codecogs.com/gif.latex?\inline&space;m" title="m" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;n" title="n" /> are defined in the `<sp_law>` element in the XML input file and <img src="https://latex.codecogs.com/gif.latex?\inline&space;m_{t}" title="mt" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{t}" title="nt" /> are defined in 
+the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.latex?\inline&space;k_w" title="kw" /> & <img src="https://latex.codecogs.com/gif.latex?\inline&space;b" title="b" />.
 
 ```xml
     <sp_law>
