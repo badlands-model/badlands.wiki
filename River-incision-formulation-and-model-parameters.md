@@ -215,7 +215,7 @@ Below we present the different options defined in **pyBadlands** to model _f(Qs)
         -->
         <modeltype>1</modeltype>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
 
 The linear decline model holds that the primary influence of sediment flux is to inhibit erosion. The concept is that incision potential decreases as a larger fraction of stream energy is expended on transport, rather than erosion, processes. Thus detachment potential decreases linearly from a maximum where there is negligible sediment flux to zero where sediment flux equals transport capacity:
@@ -237,7 +237,7 @@ The linear decline model holds that the primary influence of sediment flux is to
         -->
         <modeltype>2</modeltype>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
 
 Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following Sklar and Dietrich [1998], we adopt a parabolic form that reaches a maximum at Qs/Qc = 1/2:
@@ -258,7 +258,7 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
         -->
         <modeltype>3</modeltype>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
 
 ### Saltation-Abrasion
@@ -324,7 +324,7 @@ the `<sedfluxfunction>` as well as _kw_ & _b_.
         <kw>1</kw>
         <b>0.5</b>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
 
 ### Abrasion-Incision
@@ -382,5 +382,5 @@ the `<sedfluxfunction>` as well as _kw_ & _b_.
         <kw>1</kw>
         <b>0.5</b>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
