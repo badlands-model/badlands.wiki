@@ -247,6 +247,10 @@ __References:__
     </creep>
 ```
 
+<div align="center">
+    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+</div>
+
 # <a name="sedflux"></a> Sediment flux – dependent bedrock incision models
 
 The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
