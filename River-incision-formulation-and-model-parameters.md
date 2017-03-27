@@ -118,7 +118,7 @@ These parameters are defined in the **Stream power law parameters** element (_e.
         ...
     </sp_law>
 ```
-where `<erodibility>` refers to _Ksp_ in the above equation.
+where `<erodibility>` refers to <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{SP}" /> in the above equation.
 
 ## <a name="precipit"></a>  Precipitation dependent erodibility
 
