@@ -313,9 +313,9 @@ An additional term is now introduced in the stream power model:
 <img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K&space;f(Q_s)&space;A^m&space;S^n" title="f(qs)" />
 </div>
 
-the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function _f(Qs)_ is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (Qt) exceeds sediment flux (Qs). Where sediment flux equals or exceeds transport capacity (Qs/Qc>=1) the system is by definition transport-limited (and further is depositional if Qs/Qc>1).
+the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> term represents a variety of plausible models for the dependence of river incision rate on sediment flux. The function <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" /> is assumed to equal unity in the standard **detachment-limited stream power model**, which is by definition applicable only where sediment transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{t}" title="Q_{t}" />) exceeds sediment flux (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_{s}" title="Q_{s}" />). Where sediment flux equals or exceeds transport capacity (<img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_{t} \ge 1" title="Q_{s}/Q_{t}" />) the system is by definition transport-limited (and further is depositional if <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_{t} \gt 1" title="Q_{s}/Q_{t}" />).
 
-Below we present the different options defined in **pyBadlands** to model _f(Qs)_.
+Below we present the different options defined in **pyBadlands** to model <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />.
 
 <div align="center">
     <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
