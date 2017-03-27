@@ -4,7 +4,7 @@
    - [Lake/depression deposition](#lake)
    - [Marine deposition](#marine)
 - [Sediment flux – dependent bedrock incision models](#sedflux)
-   - [Transport-limited & stream power incision laws](#Transportlimited)
+   - [Transport-limited & stream power incision laws](#transportlimited)
    - [Linear sediment flux dependency (option 1)](#opt1)
    - [Parabolic sediment flux dependency (option 2)](#opt2)
    - [Saltation-Abrasion / Abrasion Incision rules (option 3)](#opt3)
