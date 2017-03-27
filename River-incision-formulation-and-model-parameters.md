@@ -94,6 +94,10 @@ In **pyBadlands**, the default fluvial bedrock incision model is based on the **
 
 where _Ksp_ is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
 
+<div align="center">
+    <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/spl.png" alt="Illustration of the effect of stream power law" title="Illustration of the effect of stream power law."</img>
+</div>
+
 These parameters are defined in the **Stream power law parameters** element (_e.g._ `<sp_law>`) in the XML input file: 
 ```xml
     <sp_law>
