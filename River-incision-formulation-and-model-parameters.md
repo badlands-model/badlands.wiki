@@ -30,6 +30,58 @@ These parameters are defined in the **Stream power law parameters** element (_e.
 ```
 where `<erodibility>` refers to _K_ in the above equation.
 
+## Precipitation dependent erodibility
+
+In **pyBadlands** it is possible to incorporate local precipitation-dependent effects on bedrock erodibility into the river incision model. The approach proposed by Murphy et al. (2016) greatly improves predictions of incision rate.  The previous equation can be modified to explicitly incorporate the effect of local mean annual precipitation rate, P, on erodibility:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_i&space;P^d&space;A^m&space;S^n" title="precipitation" />
+</div>
+
+where _Ki_ is the precipitation-independent component of erodibility, _P_ the precipitation rate (m/yr) and _d_ the precipitation exponent. This is defined in the XML input file using the following declaration:
+
+```xml
+    <sp_law>
+        ...
+        <!-- Values of m and n indicate how the incision rate scales
+             with bed shear stress for constant value of sediment flux
+             and sediment transport capacity.
+             Generally, m and n are both positive, and their ratio
+             (m/n) is considered to be close to 0.5 -->
+        <m>0.5</m>
+        <n>1.0</n>
+        <!-- The erodibility coefficient is scale-dependent and its value depend
+              on lithology and mean precipitation rate, channel width, flood
+              frequency, channel hydraulics. In case where the erodibility 
+              structure is turned on, this coefficient is applied to the reworked
+              sediments. -->
+        <erodibility>1.e-6</erodibility>
+        ...
+    </sp_law>
+    
+    <!-- Flux-dependent function structure  (optional)
+         It is possible to modify the general detachment limited law to simulate channel
+         evolution governed by sediment flux–dependent bedrock incision rules.
+    -->
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>0</modeltype>
+        <!-- Erodibility dependence to the precipitation is defined with an exponent.
+           Default value is set to 0. See Murphy et al. (2016), Nature, 532. -->
+        <mp>0.</mp>
+    </sedfluxfunction>
+```
+where `<mp>` is the precipitation exponent (_d_) as defined in Murphy et al (2016), and `<erodibility>` is the coefficient _Ki_.
+
+__References:__
++ Murphy, B. P.,  J. P. Johnson, N. M. Gasparini, and L. S. Sklar (2016), Chemical weathering as a mechanism for the climatic control of bedrock river incision, Nature, 532, pp. 223-227.
+
 # Sediment flux – dependent bedrock incision models
 
 The stream power model formulation assumes that sediment load supplied from upstream does not influence the incision rate. In other words, the long-term sediment carrying capacity of a detachment-limited rivers greatly exceeds the sediment supply. Field observations suggest that better representation of bedrock channel incision needs to take into account the role of sediment flux.
@@ -62,7 +114,7 @@ The parameters used to compute the sediment transport capacity _Qt_ are defined 
         <!-- Transportability of channel sediment (erodibility coefficient) -->
         <kt>2.e-6</kt>
         ...
-    </sedfluxfunction >
+    </sedfluxfunction>
 ```
 
 An additional term is now introduced in the stream power model: 
@@ -117,8 +169,7 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
 </div>
 
-
-## Saltation-Abrasion incision (option 3)
+## Saltation-Abrasion / Abrasion Incision rules (option 3)
 ```xml
     <sedfluxfunction>
         <!-- Incision model type is defined with an integer between 0 and 3:
@@ -133,3 +184,126 @@ Unlike the linear decline model, the parabolic model holds that sediment flux ha
     </sedfluxfunction >
 ```
 
+### Saltation-Abrasion
+
+The incision rule developed by Sklar and Dietrich [1998, 2004] provides a process-specific, mechanistic relation for bedrock incision by the abrasion of saltating bed load of a single grain size on a planar bed. Following Whipple and Tucker, 2002, two terms are defined in the function _f(Qs)_:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="saltation-abrasion" />
+</div>
+
+The first term in this second bracket, (Qs/W), quantifies the volume of sediment per unit width available as tools. The second term, (1-(Qs/Qt)), describes the cover effect, where increasing sediment flux relative to transport capacity diminishes the incision rate. Following Crosby et al. (2007) the saltation-abrasion rule shares the same functional form as the generic sediment flux–dependent incision rule presented by Whipple and Tucker (2002), but instead uses significantly different values for the exponents on discharge and slope:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{SA}&space;f(Q_s)&space;A^{-0.25}&space;S^{-0.5}" title="ESA" />
+</div>
+with 
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Q_t&space;=&space;K_{t}&space;A^{m_t}&space;S^{n_t}" title="trans" />
+</div>
+and the channel width is expressed as a power law relation between width and discharge,
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?W&space;=&space;k_{w}&space;A^{b}" title="width" />
+</div>
+
+where _Ksa_, _m_ & _n_ are defined in the `<sp_law>` element in the XML input file and _mt_ & _nt_ are defined in 
+the `<sedfluxfunction>` as well as _kw_ & _b_.
+
+```xml
+    <sp_law>
+        ...
+        <!-- Values of m and n indicate how the incision rate scales
+             with bed shear stress for constant value of sediment flux
+             and sediment transport capacity.
+             Generally, m and n are both positive, and their ratio
+             (m/n) is considered to be close to 0.5 -->
+        <m>-0.25</m>
+        <n>-0.5</n>
+        <!-- The erodibility coefficient is scale-dependent and its value depend
+              on lithology and mean precipitation rate, channel width, flood
+              frequency, channel hydraulics. In case where the erodibility 
+              structure is turned on, this coefficient is applied to the reworked
+              sediments. -->
+        <erodibility>5.e-3</erodibility>
+        ...
+    </sp_law>
+
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>3</modeltype>
+        <!-- Volumetric sediment transport capacity formulation is built with a stream power law
+             and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
+        <mt>1.5</mt>
+        <nt>1.</nt>
+        <!-- Transportability of channel sediment (erodibility coefficient) -->
+        <kt>2.e-6</kt>
+        <!-- Power law relation between channel width and discharge -->
+        <kw>1</kw>
+        <b>0.5</b>
+        ...
+    </sedfluxfunction >
+```
+
+### Abrasion-Incision
+
+Parker [2004] presents an incision model in which two processes dominate erosion of the channel bed: plucking of bedrock blocks and abrasion by saltating bed load. The only functional difference between this model and the saltation-abrasion model is that the exponents on both the discharge and the slope are equal to zero:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?E&space;=&space;K_{GA}&space;\frac{Q_s}{W}&space;\left(&space;1&space;-\frac{Q_s}{Q_t}&space;\right)" title="ESA" />
+</div>
+
+with the channel width expressed as a power law relation between width and discharge,
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?W&space;=&space;k_{w}&space;A^{b}" title="width" />
+</div>
+
+
+where _Kga_, _m_ & _n_ are defined in the `<sp_law>` element in the XML input file and _mt_ & _nt_ are defined in 
+the `<sedfluxfunction>` as well as _kw_ & _b_.
+
+```xml
+    <sp_law>
+        ...
+        <!-- Values of m and n indicate how the incision rate scales
+             with bed shear stress for constant value of sediment flux
+             and sediment transport capacity.
+             Generally, m and n are both positive, and their ratio
+             (m/n) is considered to be close to 0.5 -->
+        <m>0</m>
+        <n>0</n>
+        <!-- The erodibility coefficient is scale-dependent and its value depend
+              on lithology and mean precipitation rate, channel width, flood
+              frequency, channel hydraulics. In case where the erodibility 
+              structure is turned on, this coefficient is applied to the reworked
+              sediments. -->
+        <erodibility>5.e-3</erodibility>
+        ...
+    </sp_law>
+
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 3:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - saltation abrasion incision model
+             See Crosby et al. (2007), JGR, 112 for more information.
+        -->
+        <modeltype>3</modeltype>
+        <!-- Volumetric sediment transport capacity formulation is built with a stream power law
+             and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
+        <mt>1.5</mt>
+        <nt>1.</nt>
+        <!-- Transportability of channel sediment (erodibility coefficient) -->
+        <kt>2.e-6</kt>
+        <!-- Power law relation between channel width and discharge -->
+        <kw>1</kw>
+        <b>0.5</b>
+        ...
+    </sedfluxfunction >
+```
