@@ -46,12 +46,13 @@ In **pyBadlands** river incision and deposition is parametrised using the follow
          evolution governed by sediment flux–dependent bedrock incision rules.
     -->
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
         <modeltype>0</modeltype>
         <!-- Volumetric sediment transport capacity formulation is built with a stream power law
@@ -81,11 +82,11 @@ In this page we explain how to setup these variables to simulate different erosi
 - [Sediment flux – dependent bedrock incision models](#sedflux)
    - [Transport-limited & stream power incision laws](#transportlimited)
    - [Linear sediment flux dependency (option 1)](#opt1)
-   - [Parabolic sediment flux dependency (option 2)](#opt2)
-   - [Saltation-Abrasion / Abrasion Incision rules (option 3)](#opt3)
+   - [Almost parabolic sediment flux dependency (option 2)](#opt2)
+   - [Turowski dynamic cover model (option 3)](#opt4)
+   - [Saltation-Abrasion / Abrasion Incision rules (option 4)](#opt3)
      - [Saltation-Abrasion](#opt3a)
      - [Abrasion-Incision](#opt3b)
-
 
 <div align="center">
     <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs2.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Hobley et al. (2011)."</img>
@@ -166,12 +167,13 @@ where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{i}" title=
          evolution governed by sediment flux–dependent bedrock incision rules.
     -->
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
         <modeltype>0</modeltype>
         <!-- Erodibility dependence to the precipitation is defined with an exponent.
@@ -334,12 +336,13 @@ Below we present the different options defined in **pyBadlands** to model <img s
 ## <a name="opt1"></a> Linear sediment flux dependency (option 1)
 ```xml
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
-              + 1 - generalised undercapacity model (linear sedflux dependency) [tool effect]
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
         <modeltype>1</modeltype>
         ...
@@ -352,38 +355,48 @@ The linear decline model holds that the primary influence of sediment flux is to
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;\frac{Q_s}{Q_t}" title="linear" />
 </div>
 
-## <a name="opt2"></a> Parabolic sediment flux dependency (option 2)
+## <a name="opt2"></a> Almost parabolic sediment flux dependency (option 2)
 ```xml
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
         <modeltype>2</modeltype>
         ...
     </sedfluxfunction>
 ```
 
-Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following **Sklar & Dietrich** [1998], we adopt a parabolic form that reaches a maximum at <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;=&space;1/2" title="Q_s/Q_t = 1/2" />:
+Unlike the linear decline model, the parabolic model holds that sediment flux has a dual role in the erosion process. When sediment flux is low relative to capacity, erosion potential increases with sediment flux because the sediment provides the tools for bedrock abrasion and perhaps also for creating the fractures required for plucking. However, as in the linear decline model, eventually sediment flux inhibits erosion as sediment swamps the system and begins to protect the bed from impacts by saltating particles. Following **Sklar & Dietrich** [1998], we adopt a parabolic form that reaches a maximum at <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;=&space;1/2" title="Q_s/Q_t = 1/2" />. The function however is slightly modified based on Gasparini et al. [2007] in which erosion can still take place when there is no sediment load, theoretically through processes other other than wear by sediment, such as plucking or solution. This assumption is also made partly as a boundary condition to avoid infinite slopes.
 
+When  <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;>&space;0.1" title="Q_s/Q_t >0.1" />
+the function takes the form:
 <div align="center">
 <img src="https://latex.codecogs.com/gif.latex?f(Q_s)&space;=&space;1&space;-&space;4&space;\left(&space;\frac{Q_s}{Q_t}&space;-&space;0.5&space;\right)^2" title="parabola" />
 </div>
+and when <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;>&space;0.1" title="Q_s/Q_t <=0.1" />
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Qs)&space;=&space;2.6(\frac{Q_s}{Q_t})&plus;0.1" title="f(Qs) = 2.6(\frac{Q_s}{Q_t})+0.1" />
+</div>
 
-## <a name="opt3"></a> Saltation-Abrasion / Abrasion Incision rules (option 3)
+## <a name="opt4"></a> Turowski dynamic cover model (option 3)
+
+## <a name="opt3"></a> Saltation-Abrasion / Abrasion Incision rules (option 4)
 ```xml
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
-        <modeltype>3</modeltype>
+        <modeltype>4</modeltype>
         ...
     </sedfluxfunction>
 ```
@@ -433,14 +446,15 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
     </sp_law>
 
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
-        <modeltype>3</modeltype>
+        <modeltype>4</modeltype>
         <!-- Volumetric sediment transport capacity formulation is built with a stream power law
              and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
         <mt>1.5</mt>
@@ -494,14 +508,15 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
     </sp_law>
 
     <sedfluxfunction>
-        <!-- Incision model type is defined with an integer between 0 and 3:
+        <!-- Incision model type is defined with an integer between 0 and 4:
               + 0 - detachment limited (default) does not required to set additional parameters.
               + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
               + 2 - parabolic sedflux dependency [tool & cover effect]
-              + 3 - saltation abrasion incision model
-             See Crosby et al. (2007), JGR, 112 for more information.
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
         -->
-        <modeltype>3</modeltype>
+        <modeltype>4</modeltype>
         <!-- Volumetric sediment transport capacity formulation is built with a stream power law
              and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
         <mt>1.5</mt>
