@@ -385,6 +385,35 @@ and when <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&sp
 
 ## <a name="opt4"></a> Turowski dynamic cover model (option 3)
 
+```xml
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 4:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
+        -->
+        <modeltype>3</modeltype>
+        ...
+    </sedfluxfunction>
+```
+
+**Turowski et al.** [2007] noted that parabolic‐type forms do not match laboratory studies of bed abrasion. They showed that allowing for dynamic covering of the bed by sediment and spatial heterogeneity of the armoring of the bed creates an exponential decrease for the cover term. Such an adjustment allowed them to more accurately model the original Sklar and Dietrich [2001] experimental results.
+
+In **pyBadlands** this hybrid model is defined using a Gaussian function of two combined Gaussians. The first Gaussian is defined for <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;\le&space;0.35" title="Q_s/Q_t <=0.35" /> using the following expression:
+
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Qs)&space;=&space;exp(-\frac{({Q_s}/{Q_t}&space;-&space;0.35)^2}{(0.22)^2})" title="f(Qs) = exp(-\frac{({Q_s}/{Q_t} - 0.35)^2}{(0.22)^2})" />
+</div>
+
+and is defined as:
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(Qs)&space;=&space;exp(-\frac{({Q_s}/{Q_t}&space;-&space;0.35)^2}{(0.6)^2})" title="f(Qs) = exp(-\frac{({Q_s}/{Q_t} - 0.35)^2}{(0.6)^2})" />
+</div>
+for <img src="https://latex.codecogs.com/gif.latex?\inline&space;Q_s/Q_t&space;>&space;0.35" title="Q_s/Q_t >0.35" />.
+
 ## <a name="opt3"></a> Saltation-Abrasion / Abrasion Incision rules (option 4)
 ```xml
     <sedfluxfunction>
