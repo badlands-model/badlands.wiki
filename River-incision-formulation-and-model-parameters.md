@@ -86,6 +86,16 @@ In this page we explain how to setup these variables to simulate different erosi
      - [Saltation-Abrasion](#opt3a)
      - [Abrasion-Incision](#opt3b)
 
+
+<div align="center">
+    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs2.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Hobley et al. (2011)."</img>
+</div>
+
+_Model space for stream power‐based incision laws. Hybrid models shown are (i) linear decline (pure cover) [Beaumont et al., 1992] and three versions of “tools and cover”‐type models: (ii) parabolic [Sklar and Dietrich, 2004], (iii) almost parabolic [Gasparini et al., 2006], and (iv) Turowski et al. [2007] dynamic cover models. All three are based upon detachment limited‐type assumptions (i.e., equations (1) and (2)). Note that the pure detachment (red) and transport limited (green) domains are orthogonal. Transport limited conditions are not simply the “end‐point” of a pure detachment limited system, and all efficiencies of incision are possible in a sediment‐saturated channel (depending on sediment flux divergence downstream, as opposed to its magnitude). Note that values of relative sed- iment flux greater than 1 are forbidden for incising channels. Small arrows indicate that it is possible to consider the space where incision efficiency is controlled by relative sediment flux (yellow; the main body of the diagram) both from the traditional hybrid detachment limited perspective (A) but also potentially from a modified transport limited perspec- tive (B)._ from Hobley et al. [2011]
+
++ Hobley, D. E. J., H. D. Sinclair, S. M. Mudd, and P. A. Cowie (2011), Field calibration of sediment flux dependent river incision, J. Geophys. Res., 116, F04017, doi:10.1029/2010JF001935.
+
+
 # <a name="spm"></a> Stream power model
 
 In **pyBadlands**, the default fluvial bedrock incision model is based on the **detachment-limited stream power law**, in which the bedrock incision rate is a power law function of _PA_, the upstream discharge, and _S_, the sine of the bed angle (the slope):
@@ -318,7 +328,7 @@ the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title
 Below we present the different options defined in **pyBadlands** to model <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />.
 
 <div align="center">
-    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
+    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs1.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
 </div>
 
 ## <a name="opt1"></a> Linear sediment flux dependency (option 1)
