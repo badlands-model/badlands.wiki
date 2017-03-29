@@ -569,10 +569,26 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
         ...
     </sedfluxfunction>
 
+```
+
 # <a name="bedslp"></a> Bedload material dependent incision
+
+```xml
+    <sedfluxfunction>
+        ...
+        <!-- Bedload versus slope dependency. This option changes the amount of incision based on
+             the proportion of bedload material (i.e. gravels) present in stream. For any point in
+             the landscape the amount of bedload material is assumed slope-dependent. The user can
+             choose between the following options:
+              + 0 - no dependency (default)
+              + 1 - linear dependency
+              + 2 - exponential growth
+              + 3 - logarithmic growth
+        -->
+        <bedslp>0</bedslp>
+    </sedfluxfunction>
+```
 
 <div align="center">
     <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/bedslp1.png" alt="Bedload slope dependent function" title="Bedload slope dependent function."</img>
 </div>
-
-```
