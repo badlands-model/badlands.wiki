@@ -67,6 +67,16 @@ In **pyBadlands** river incision and deposition is parametrised using the follow
         <!-- Erodibility dependence to the precipitation is defined with an exponent.
            Default value is set to 0. See Murphy et al. (2016), Nature, 532. -->
         <mp>0.</mp>
+        <!-- Bedload versus slope dependency. This option changes the amount of incision based on
+             the proportion of bedload material (i.e. gravels) present in stream. For any point in
+             the landscape the amount of bedload material is assumed slope-dependent. The user can
+             choose between the following options:
+              + 0 - no dependency (default)
+              + 1 - linear dependency
+              + 2 - exponential growth
+              + 3 - logarithmic growth
+        -->
+        <bedslp>0</bedslp>
     </sedfluxfunction>
 ```
 
