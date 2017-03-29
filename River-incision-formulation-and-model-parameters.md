@@ -97,6 +97,7 @@ In this page we explain how to setup these variables to simulate different erosi
    - [Saltation-Abrasion / Abrasion Incision rules (option 4)](#opt3)
      - [Saltation-Abrasion](#opt3a)
      - [Abrasion-Incision](#opt3b)
+- [Bedload material dependent incision](#bedslp)
 
 <div align="center">
     <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs2.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Hobley et al. (2011)."</img>
@@ -567,4 +568,11 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
         <b>0.5</b>
         ...
     </sedfluxfunction>
+
+# <a name="bedslp"></a> Bedload material dependent incision
+
+<div align="center">
+    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/bedslp1.png" alt="Bedload slope dependent function" title="Bedload slope dependent function."</img>
+</div>
+
 ```
