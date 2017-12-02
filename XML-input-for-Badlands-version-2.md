@@ -348,8 +348,11 @@ OPTIONAL
         <caerial>0.001</caerial>
         <!-- Marine diffusion coefficient [m2/a] -->
         <cmarine>0.005</cmarine>
+        <!-- Critical slope for non-linear diffusion [m/m] - optional.
+             Default value is set to 0 meaning non-lnear diffusion is not considered. -->
+        <cslp>0.8</cslp>
         <!-- River transported sediment diffusion
-             coefficient in marine realm [m2/a] (optional) -->
+             coefficient in marine realm [m2/a] -->
         <criver>10.</criver>
     </creep>
 ```
