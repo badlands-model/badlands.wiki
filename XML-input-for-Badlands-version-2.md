@@ -287,6 +287,8 @@ OPTIONAL
     </sp_law>
 ```
 
+A complete list of the different formulations for fluvial processes from detachment to transport limited cases is given on the following [wiki page](https://github.com/badlands-model/pyBadlands/wiki/River-incision-formulation-and-model-parameters)
+
 ## <a name="erodibility-structure"></a> Erodibility structure
 
 OPTIONAL
