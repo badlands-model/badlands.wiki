@@ -29,9 +29,10 @@ For additional information regarding how to set up a **pyBadlands** simulation, 
 - [Stream power law structure](#stream-power-law-structure)
 - [Erodibility structure](#erodibility-structure)
 - [Hillslope structure](#hillslope-structure)
+- [Wave structure](#wave-structure)
+- [Carbonate structure](#carbonate-structure)
 - [Flexural isostasy structure](#flexural-isostasy-structure)
 - [Output folder](#output-folder)
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -58,9 +59,6 @@ REQUIRED
              surface at the start of the simulation. The default value is 0
              to turn the option off, put it to 1 to enable it. (Optional) -->
         <nopit>0</nopit>
-        <!-- Underworld flag used to enable underworld linkage. The default value is 0
-             to turn the option off, put it to 1 to enable it.  (Optional) -->
-        <udw>0</udw>
     </grid>
 ```
 
@@ -89,6 +87,10 @@ REQUIRED
         <maxdt>1000.</maxdt>
         <!-- Display interval [a] -->
         <display>5000.</display>
+        <!-- Mesh output frequency based on the display interval. (integer)
+             Considering a display interval of T yrs and a mesh output of K
+             the mesh will be stored every T*K yrs - (optional default is 1) -->
+        <meshout>28</meshout>
     </time>
 ```
 
@@ -103,19 +105,6 @@ OPTIONAL
         <stratdx>500.</stratdx>
         <!-- Stratal layer interval [a] -->
         <laytime>2500.</laytime>
-        <!-- Number of stratigraphic regions (optional) -->
-        <region>1</region>
-        <!-- Region bounding box (optional)-->
-        <domain>
-            <!-- Lower left corner X coordinate -->
-            <llcx>87000</llcx>
-            <!-- Lower left corner Y coordinate -->
-            <llcy>34000</llcy>
-            <!-- Upper right corner X coordinate -->
-            <urcx>132000</urcx>
-            <!-- Upper right corner Y coordinate -->
-            <urcy>169000</urcy>
-        </domain>
     </strata>
 ```
 
@@ -285,6 +274,45 @@ OPTIONAL
              to be set between ]0,1[. Default value is 0.9 (optional). -->
         <diffprop>0.05</diffprop>
     </sp_law>
+
+    <!-- Flux-dependent function structure  (optional)
+         It is possible to modify the general detachment limited law to simulate channel
+         evolution governed by sediment flux–dependent bedrock incision rules.
+         Visit tinyurl.com/badlands-incision for more information.
+    -->
+    <sedfluxfunction>
+        <!-- Incision model type is defined with an integer between 0 and 4:
+              + 0 - detachment limited (default) does not required to set additional parameters.
+              + 1 - generalised undercapacity model (linear sedflux dependency) [cover effect]
+              + 2 - parabolic sedflux dependency [tool & cover effect]
+              + 3 - Turowski sedflux dependency [tool & cover effect]
+              + 4 - saltation abrasion incision model
+             See Hobley et al. (2011), JGR, 116 for more information.
+        -->
+        <modeltype>0</modeltype>
+        <!-- Volumetric sediment transport capacity formulation is built with a stream power law
+             and requires the definition of 2 exponents for water discharge (mt) and slope (nt). -->
+        <mt>1.5</mt>
+        <nt>1.</nt>
+        <!-- Transportability of channel sediment (erodibility coefficient) -->
+        <kt>2.e-6</kt>
+        <!-- Power law relation between channel width and discharge -->
+        <kw>1</kw>
+        <b>0.5</b>
+        <!-- Erodibility dependence to the precipitation is defined with an exponent.
+           Default value is set to 0. See Murphy et al. (2016), Nature, 532. -->
+        <mp>0.</mp>
+        <!-- Bedload versus slope dependency. This option changes the amount of incision based on
+             the proportion of bedload material (i.e. gravels) present in stream. For any point in
+             the landscape the amount of bedload material is assumed slope-dependent. The user can
+             choose between the following options:
+              + 0 - no dependency (default)
+              + 1 - linear dependency
+              + 2 - exponential growth
+              + 3 - logarithmic growth
+        -->
+        <bedslp>0</bedslp>
+    </sedfluxfunction>
 ```
 
 A complete list of the different formulations for fluvial processes from detachment to transport limited cases is given on the following [wiki page](https://github.com/badlands-model/pyBadlands/wiki/River-incision-formulation-and-model-parameters)
@@ -357,6 +385,149 @@ OPTIONAL
     </creep>
 ```
 
+## <a name="wave-structure"></a> Wave structure
+
+OPTIONAL
+
+```xml
+    <!-- Wave global parameters structure -->
+    <waveglobal>
+        <!-- Wave model to consider either SWAN or WaveSed.
+             Default is WaveSed (wmodel = 0). -->
+        <wmodel>0</wmodel>
+        <!-- Wave interval [a] -->
+        <twave>250.</twave>
+        <!-- Wave grid resolution [m] -->
+        <wres>1000.</wres>
+        <!-- Maximum depth for wave influence [m] -->
+        <wbase>20</wbase>
+        <!-- Number of wave climate temporal events. -->
+        <events>1</events>
+        <!-- Mean grain size diameter [m] -->
+        <d50>0.0001</d50>
+        <!-- Wave sediment diffusion coefficient. Default is 50. -->
+        <wCd>50.</wCd>
+        <!-- Wave sediment entrainment coefficient. Value needs to be
+             set between ]0,1]. Default is 0.5 -->
+        <wCe>0.35</wCe>
+        <!-- Maximum wave-induced erosion [m] -->
+        <wEro>0.5</wEro>
+        <!-- Maximum depth for wave influence [m] -->
+        <wbase>10</wbase>
+        <!--  Steps used to perform sediment transport.
+              Default is 1000. -->
+        <tsteps>500</tsteps>
+        <!--  Steps used to perform sediment diffusion.
+              Default is 1000. -->
+        <dsteps>500</dsteps>
+    </waveglobal>
+
+    <!-- Wave definition based on wave global structure.
+         The wave field needs to be ordered by increasing start time.
+         The time needs to be continuous between each field without overlaps. -->
+    <wave>
+        <!-- Wave start time [a] -->
+        <start>-14000.</start>
+        <!-- Wave end time [a] -->
+        <end>0</end>
+        <!-- Wave climates number -->
+        <climNb>3</climNb>
+        <!-- Climatic wave definition for WaveSed model. -->
+        <climate>
+            <!-- Percentage of time this event is active during the time interval. -->
+            <perc>0.3</perc>
+            <!-- Significant wave height (in m) -->
+            <hs>2.</hs>
+            <!-- Wave direction in degrees (between 0 and 360) from the
+                 X-axis (horizontal) anti-clock wise. It specifies where the waves are
+                 actually coming from. The wave directions are reduced to 8 possible ones:
+                 East (dir = 0) - North (dir = 90) - West (dir = 180) - South (dir = 270) -
+                 NE (0<dir<90) - NW (90<dir<180) - SW (180<dir<270) - SE (dir>270). -->
+            <dir>0</dir>
+        </climate>
+        <!-- Climatic wave definition for WaveSed model. -->
+        <climate>
+            <!-- Percentage of time this event is active during the time interval. -->
+            <perc>0.3</perc>
+            <!-- Significant wave height (in m) -->
+            <hs>2.</hs>
+            <!-- Wave direction in degrees (between 0 and 360) from the
+                 X-axis (horizontal) anti-clock wise. It specifies where the waves are
+                 actually coming from. The wave directions are reduced to 8 possible ones:
+                 East (dir = 0) - North (dir = 90) - West (dir = 180) - South (dir = 270) -
+                 NE (0<dir<90) - NW (90<dir<180) - SW (180<dir<270) - SE (dir>270). -->
+            <dir>30</dir>
+        </climate>
+        <!-- Climatic wave definition for WaveSed model. -->
+        <climate>
+            <!-- Percentage of time this event is active during the time interval. -->
+            <perc>0.4</perc>
+            <!-- Significant wave height (in m) -->
+            <hs>2.</hs>
+            <!-- Wave direction in degrees (between 0 and 360) from the
+                 X-axis (horizontal) anti-clock wise. It specifies where the waves are
+                 actually coming from. The wave directions are reduced to 8 possible ones:
+                 East (dir = 0) - North (dir = 90) - West (dir = 180) - South (dir = 270) -
+                 NE (0<dir<90) - NW (90<dir<180) - SW (180<dir<270) - SE (dir>270). -->
+            <dir>300</dir>
+        </climate>
+    </wave>
+```
+
+## <a name="carbonate-structure"></a> Carbonate structure
+
+OPTIONAL
+
+```xml
+    <!-- Specify species 1 growth functions based on 3 main controlling forces: depth,
+         sedimentation rate and ocean wave height.
+         These functions are defined as csv files produced using pre-processing IPython
+         notebook. -->
+
+    <carb>
+        <!-- Specify initial basement structure (0) for hard rock and (1) for loose sediment. -->
+        <baseMap>data/base500south.csv</baseMap>
+        <!-- Wave interval [a] -->
+        <tcarb>50.</tcarb>
+    </carb>
+
+    <species1>
+        <!-- Species 1 growth rate [m/yr]. -->
+        <growth>0.009</growth>
+        <!-- Depth control on species 1 evolution. -->
+        <depthControl>data/depthcontrol1.csv</depthControl>
+        <!-- Ocean wave height control on species 1 evolution. -->
+        <waveControl>data/wavecontrolcarb1.csv</waveControl>
+        <!-- Sedimentation control on species 1 evolution. -->
+        <sedControl>data/sedcontrolcarb1.csv</sedControl>
+    </species1>
+
+    <!-- Specify species 2 growth functions based on 3 main controlling forces: depth,
+         sedimentation rate and ocean wave height.
+         These functions are defined as csv files produced using pre-processing IPython
+         notebook. -->
+    <species2>
+        <!-- Species 2 growth rate [m/yr]. -->
+        <growth>0.005</growth>
+        <!-- Depth control on species 2 evolution. -->
+        <depthControl>data/depthcontrol2.csv</depthControl>
+        <!-- Ocean wave height control on species 2 evolution. -->
+        <waveControl>data/wavecontrolcarb2.csv</waveControl>
+        <!-- Sedimentation control on species 2 evolution. -->
+        <sedControl>data/sedcontrolcarb2.csv</sedControl>
+    </species2>
+
+    <!-- Specify pelagic deposition functions based on depth control.
+         The function is defined as csv file produced using pre-processing IPython
+         notebook. -->
+    <pelagic>
+        <!-- Pelagic deposition rate [m/yr]. -->
+        <growth>0.00005</growth>
+        <!-- Depth control on pelagic deposition. -->
+        <depthControl>data/pelagiccontrol.csv</depthControl>
+    </pelagic>
+```
+
 ## <a name="flexural-isostasy-structure"></a> Flexural isostasy structure
 
 OPTIONAL
@@ -394,6 +565,14 @@ OPTIONAL
              Te value [m]. You will need to ensure that the grid dimensions match the number of
              points given for the flexural grid resolution - (optional) -->
         <elasticGrid>data/elasticthickness.csv</elasticGrid>
+        <!-- In case where the lithospheric elastic thickness (Te) varies with time.
+             The elastic thickness relates to the age of the lithosphere with a simple equation that
+             results from the square-root time dependence of lithospheric cooling via thermal conduction.
+                            Te = a1 x sqrt(dt) + a2
+             You will need to define the coefficient for a1 and a2 where a1 is the slope of the dependency
+             and a2 the initial elastic thickness [m] at the start of the simulation - (optional) -->
+        <elasticA1>2.7</elasticA1>
+        <elasticA2>10000.</elasticA2>
         <!-- Finite difference boundary conditions:
               + 0Displacement0Slope: 0-displacement-0-slope boundary condition
               + 0Moment0Shear: "Broken plate" boundary condition: second and
