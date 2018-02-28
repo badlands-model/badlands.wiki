@@ -273,6 +273,12 @@ OPTIONAL
         <!-- Proportion of marine sediment deposited on downstream nodes. It needs
              to be set between ]0,1[. Default value is 0.9 (optional). -->
         <diffprop>0.05</diffprop>
+        <!-- Critical density of water+sediment flux to trigger hyperpycnal current
+             off shore - (optional) -->
+        <dens_cr>1060.</dens_cr>
+        <!-- Deep basin depth under which hyperpycnal flow are forced to 
+             deposit [m] - (optional) -->
+        <deepbasin>-2500.</deepbasin>
     </sp_law>
 
     <!-- Flux-dependent function structure  (optional)
