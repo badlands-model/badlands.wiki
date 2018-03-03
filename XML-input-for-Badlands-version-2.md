@@ -107,7 +107,7 @@ OPTIONAL
         <laytime>2500.</laytime>
         <!-- Surface porosity  -->
         <poro0>0.52</poro0>
-        <!-- characteristic constant for Athy's porosity law  [km] -->
+        <!-- characteristic constant for Athy's porosity law  [/km] -->
         <poroC>0.47</poroC>
     </strata>
 ```
