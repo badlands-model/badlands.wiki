@@ -21,13 +21,13 @@ If you have any suggestions or if you would like to share your own Badlands temp
 **pyBadlands** main calculations are performed on a *triangular irregular network* (**TIN**). However the code performs its own triangulation based on regularly defined dataset (topography grid, rain maps, tectonic maps...). In that way the user is only required to provide some simple regularly spaced dataset. The only requirement is to follow a specific order for the declaration of each nodes values (XYZ coordinates, precipitation rates, displacement fields, ...).
  
 <div align="center">
-    <img width=300 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
+    <img width=300 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/meshIDs.png" alt="mesh Badlands" title="mesh nodes indexing for Badlands input files."</img>
 </div>
 
 The order starts from the lower left corner to the upper right corner based on a row-wise indexing (along the X-axis first) as shown in the figure above. 
 
 <div align="center">
-    <img width=350 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
+    <img width=350 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/tin.png" alt="TIN Badlands" title="internal regridding of regular input to TIN."</img>
 </div>
 
 From the regular grid, the **TIN** is then created within **pyBadlands** with a resolution which is at max equal to the regular grid resolution provided by the user but which could be down-sampled if the `<resfactor>` is used in the [XML grid structure](https://github.com/badlands-model/pyBadlands/wiki/XMLinput#grid-structure). 
