@@ -21,7 +21,7 @@ While not currently applicable to large scale parallel simulation, early researc
 This is intended to be completely transparent to you. Ideally, you should be able to substitute RemoteModel for Model and everything will run in parallel with no code changes required.
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/remote.png" alt="remote Badlands" title="running a remote Model."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/remote.png" alt="remote Badlands" title="running a remote Model."</img>
 </div>
 
 ## Model class
