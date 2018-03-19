@@ -11,7 +11,7 @@ To run **pyBadlands** from an ipython notebook you will use the ```Model``` Pyth
 * ```run_to_time()```: run the model to a specified year
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/runmodel.png" alt="running pyBadlands" title="running pyBadlands from an ipython notebook."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/runmodel.png" alt="running pyBadlands" title="running pyBadlands from an ipython notebook."</img>
 </div>
 
 # XML input file for version 2
