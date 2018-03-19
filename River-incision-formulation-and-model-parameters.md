@@ -100,7 +100,7 @@ In this page we explain how to setup these variables to simulate different erosi
 - [Bedload material dependent incision](#bedslp)
 
 <div align="center">
-    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs2.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Hobley et al. (2011)."</img>
+    <img width=550 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/fqs2.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Hobley et al. (2011)."</img>
 </div>
 
 _Model space for stream power‐based incision laws. Hybrid models shown are (i) linear decline (pure cover) [Beaumont et al., 1992] and three versions of “tools and cover”‐type models: (ii) parabolic [Sklar and Dietrich, 2004], (iii) almost parabolic [Gasparini et al., 2006], and (iv) Turowski et al. [2007] dynamic cover models. All three are based upon detachment limited‐type assumptions (i.e., equations (1) and (2)). Note that the pure detachment (red) and transport limited (green) domains are orthogonal. Transport limited conditions are not simply the “end‐point” of a pure detachment limited system, and all efficiencies of incision are possible in a sediment‐saturated channel (depending on sediment flux divergence downstream, as opposed to its magnitude). Note that values of relative sed- iment flux greater than 1 are forbidden for incising channels. Small arrows indicate that it is possible to consider the space where incision efficiency is controlled by relative sediment flux (yellow; the main body of the diagram) both from the traditional hybrid detachment limited perspective (A) but also potentially from a modified transport limited perspec- tive (B)._ from Hobley et al. [2011]
@@ -119,7 +119,7 @@ In **pyBadlands**, the default fluvial bedrock incision model is based on the **
 where <img src="https://latex.codecogs.com/gif.latex?\inline&space;K_{SP}" title="K_{SP}" /> is a dimensional coefficient describing the erodibility of the channel bed as a function of rock strength, bed roughness and climate, _P_ is the average precipitation rate and _m_ and _n_ are dimensionless positive constants.  This model, even if it does not account for sediment flux, does not necessarily assume that sediment flux is unimportant; rather it assumes that the influence of sediment flux is sufficiently captured by writing incision rate as a power function of unit stream power (or shear stress). 
 
 <div align="center">
-    <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/spl.png" alt="Illustration of the effect of stream power law" title="Illustration of the effect of stream power law."</img>
+    <img width=250 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/spl.png" alt="Illustration of the effect of stream power law" title="Illustration of the effect of stream power law."</img>
 </div>
 
 These parameters are defined in the **Stream power law parameters** element (_e.g._ `<sp_law>`) in the XML input file: 
@@ -223,7 +223,7 @@ In order to simulate alluvial plain deposition using the stream power model, we 
 Most landscape evolution models use a pit-filling algorithm to prevent the existence of depressions in the landscape. As we are interested in deposition and basins evolution, **pyBadlands** adopts another strategy in which we assume that most pits are filled with water. 
 
 <div align="center">
-    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/overspilling.png" alt="Lake/depression over spilling" title="Lake/depression over spilling."</img>
+    <img width=450 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/overspilling.png" alt="Lake/depression over spilling" title="Lake/depression over spilling."</img>
 </div>
 
 The user can choose the maximum lake level using the `<fillmax>` parameter. For each depression the maximum volume of deposition is computed and a connectivity map linking the depressions together is built by calculation the spilling points of each depressions.
@@ -247,7 +247,7 @@ The user can choose the maximum lake level using the `<fillmax>` parameter. For 
 In case of over spilling the excess sediment is transferred to the next pit as shown in the figure below: 
 
 <div align="center">
-    <img width=450 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
+    <img width=450 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/lake.png" alt="Lake/depression deposition" title="Lake/depression deposition."</img>
 </div>
 
 ## <a name="marine"></a> Marine deposition
@@ -285,7 +285,7 @@ When sediments enter the marine environment, the sediment routing (single flow d
 Comparison of marine deposited geometries for different proportions of sediment deposited on downstream nodes:
 
 <div align="center">
-    <img width=750 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/diffprop1.png" alt="Marine sediment deposition" title="Marine sediment deposition."</img>
+    <img width=750 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/diffprop1.png" alt="Marine sediment deposition" title="Marine sediment deposition."</img>
 </div>
 
 In addition to the MFD algorithm, sediment transported by rivers are redistributed using a diffusion algorithm (linear diffusion) with a diffusion coefficient defined by the `<criver>` parameter. 
@@ -304,7 +304,7 @@ __References:__
 Example of parameters values for river incision model:
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/valuesfqs0.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/valuesfqs0.png" alt="Example of incision model values " title="Example of incision model values from Crosby et al. (2007)."</img>
 </div>
 
 ## <a name="transportlimited"></a> Transport-limited & stream power incision laws
@@ -341,7 +341,7 @@ the <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title
 Below we present the different options defined in **pyBadlands** to model <img src="https://latex.codecogs.com/gif.latex?\inline&space;f(Q_{s})" title="f(Q_{s})" />.
 
 <div align="center">
-    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/fqs1.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
+    <img width=550 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/fqs1.png" alt="Illustration of postulated models of the f(qs) term" title="Illustration of postulated models of the f(qs) term based on Whipple & Tucker (2002)."</img>
 </div>
 
 ## <a name="opt1"></a> Linear sediment flux dependency (option 1)
@@ -590,5 +590,5 @@ the `<sedfluxfunction>` as well as <img src="https://latex.codecogs.com/gif.late
 ```
 
 <div align="center">
-    <img width=550 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/bedslp1.png" alt="Bedload slope dependent function" title="Bedload slope dependent function."</img>
+    <img width=550 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/bedslp1.png" alt="Bedload slope dependent function" title="Bedload slope dependent function."</img>
 </div>
