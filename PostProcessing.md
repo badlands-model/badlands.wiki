@@ -21,7 +21,7 @@ If you have any suggestions or if you would like to share your own Badlands temp
 **pyBadlands** uses [HDF5](https://www.hdfgroup.org/HDF5/) library for outputs generation. To read the **h5** files, the code creates a XML schema (*.xmf* files) that tells how the data stored in the H5 files need to be read. Then [**XDMF**](http://www.xdmf.org/) files format provides support for creation of an XML schema file that can be used to tell an application (such as [**Paraview**](http://www.paraview.org/download/) or Visit) how to read and reassemble HDF5 array data into higher level constructs.
 
 <div align="center">
-    <img width=250 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
+    <img width=250 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/output.png" alt="pyBadlands output folder" title="pyBadlands output folder."</img>
 </div>
 
 Above is a typical structure that you will find in any **pyBadlands** output folder:
@@ -43,7 +43,7 @@ Above is a typical structure that you will find in any **pyBadlands** output fol
 - discharge: it relates to the drainage area
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/hydro.png" alt="hydro Badlands" title="examples of hydrometrics and morphometrics analyse with pyBadlands."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/hydro.png" alt="hydro Badlands" title="examples of hydrometrics and morphometrics analyse with pyBadlands."</img>
 </div>
 
 [**Hydrometrics**](http://nbviewer.jupyter.org/github/badlands-model/pyBadlands-Companion/blob/master/notebooks/Hydrometrics.ipynb) refers to quantitative description and analysis of water surface. We will show how you can extract a particular catchment from a given model and compute for this particular catchment a series of paramters such as:
@@ -55,7 +55,7 @@ Above is a typical structure that you will find in any **pyBadlands** output fol
 ### Stratigraphic analyses
 
 <div align="center">
-    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/stratal.png" alt="stratal Badlands" title="stratal cross-section creation."</img>
+    <img width=400 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/stratal.png" alt="stratal Badlands" title="stratal cross-section creation."</img>
 </div>
 
 When the stratigraphic structure is turned on in **pyBadlands** it is possible to:
