@@ -1,7 +1,7 @@
 # Some notes on pyBadlands
 
 <div align="center">
-    <img width=400 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/sketch.png" alt="sketch Badlands" title="sketch of Badlands range of models."</img>
+    <img width=400 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/sketch.png" alt="sketch Badlands" title="sketch of Badlands range of models."</img>
 </div>
 
 _A schematic of 2D landscape evolution model illustrating the main variables and forces simulated with Badlands: z is the surface elevation, r refers to rainfall, sl to sea-level fluctuations, f to the flexural isostasy and u to geodynamic forces_ (from [**Salles & Hardiman, 2016**](http://dx.doi.org/10.1016/j.cageo.2016.03.011)).
@@ -20,7 +20,7 @@ Navigate through the sidebar menu on the top right corner of the page...
 List of hands-on examples showing the main capabilities of **pyBadlands**.
 
 <div align="center">
-    <img width=500 src="https://github.com/badlands-model/Badlands-doc/blob/master/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
+    <img width=500 src="https://github.com/badlands-model/Badlands-Code/blob/master/badlands-doc/figures/example.png" alt="examples Badlands" title="examples provided with pyBadlands."</img>
 </div>
 
 ## Further information 
