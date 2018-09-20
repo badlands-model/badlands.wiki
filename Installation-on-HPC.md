@@ -1,7 +1,7 @@
 ## Installation on Raijin
 
 ```bash
-INSTALLPATH=/short/q97/cm6501
+INSTALLPATH=/short/q97/XXX
 PATHUDW=$INSTALLPATH/programs/underworld2_development
  
  
