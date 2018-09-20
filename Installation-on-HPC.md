@@ -1,6 +1,42 @@
-If you need help getting started with Artemis, there are regular training courses and course notes at the bottom of http://sydney.edu.au/research_support/hpc/training/index.shtml .
+## Installation on Raijin
 
-## Installation
+```bash
+INSTALLPATH=/short/q97/cm6501
+PATHUDW=$INSTALLPATH/programs/underworld2_development
+ 
+ 
+# Install Badlands dependencies
+module load pbs dot python/2.7.11 python/2.7.11-matplotlib openmpi/1.10.2 mpi4py/2.0.0 gcc/5.2.0
+pip install -v --no-binary :all: --prefix=$INSTALLPATH pandas
+pip install -v --no-binary :all: --prefix=$INSTALLPATH zmq
+pip install git+https://github.com/badlands-model/triangle --prefix=$INSTALLPATH     
+pip install -v --no-binary :all: --prefix=$INSTALLPATH gflex
+ 
+# Define python path
+PYTHONPATH=$INSTALLPATH/lib/python2.7/site-packages:/apps/underworld/opt/h5py/2.7.1-python_2.7/lib/python2.7/site-packages/:$PATHUDW:$PATHUDW/glucifer:/apps/underworld/opt/h5py/2.7.1-python_2.7/lib/python2.7/site-packages/:/apps/mpi4py/2.0.0/lib/python2.7/site-packages/:$PYTHONPATH
+ 
+# Compile Badlands fortran modules
+cd $INSTALLPATH
+git clone https://github.com/badlands-model/pyBadlands_serial.git
+cd pyBadlands_serial/pyBadlands/libUtils/
+make
+ 
+# Export Badlands libraries in the python and ld paths
+export PYTHONPATH=$PYTHONPATH:$INSTALLPATH/pyBadlands_serial/
+export PYTHONPATH=$PYTHONPATH:$INSTALLPATH/pyBadlands_serial/pyBadlands/libUtils
+export PATH=$PATH:$INSTALLPATH/pyBadlands_serial/pyBadlands/libUtils
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$INSTALLPATH/pyBadlands_serial/pyBadlands/libUtils
+ 
+# Install Badlands
+cd $INSTALLPATH/pyBadlands_serial
+python setup.py install --prefix=$INSTALLPATH                  
+
+```
+
+
+## Installation Artemis HPC
+
+If you need help getting started with Artemis, there are regular training courses and course notes at the bottom of http://sydney.edu.au/research_support/hpc/training/index.shtml .
 
 Like for OS X, we use Anaconda to simplify installation of dependencies.
 
